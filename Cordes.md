@@ -1,7 +1,7 @@
 
 ![Cordes-removebg-preview](https://github.com/user-attachments/assets/fc0a3baa-1c71-439e-9d03-6ef5aed97dff)
 
-[1.](#o-que-é-o-Cordes)
+[1.O que é o Cordes?](#o-que-é-o-Cordes)
 
 # O que é o Cordes?
 
