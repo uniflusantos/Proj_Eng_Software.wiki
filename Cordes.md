@@ -16,3 +16,18 @@ O diagrama abaixo representa o processo:
 
 ![Cadastro_Diagrama](https://github.com/user-attachments/assets/edacbd82-8884-4583-91bb-6c20f1aec2d5)
 
+#Sistema de Suporte da Cordes
+
+Caso o cliente encontre qualquer problema durante o uso do software ou deseje solucionar qualquer dúvida, a equipe da Cordes estará disponível para contato a partir do site oficial da Cordes. Após solicitar o suporte, o cliente preencherá um formulário indicando qual o seu problema ou dúvida e de que tipo de ajuda precisa. A equipe da Cordes irá avaliar o formulário e entrar em contato com o cliente para a resolução do problema, contato que será mantido até que o cliente dê seu problema como resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
+O diagrama abaixo representa o processo:
+
+![Suporte_Diagrama](https://github.com/user-attachments/assets/dce94567-ed3a-4c4f-85ff-0fa6cc20f912)
+
+#Avaliação do software
+
+Após 30 dias de uso, o cliente receberá um email com um formulário solicitando uma avaliação do software, permitindo ao cliente fornecer feedback à equipe do Cordes sobre as funcionalidades do software e incluir comentários personalizados, possibilitando assim que o software seja melhorado a partir do feedback dos clientes. Todas as avaliações são publicadas no site oficial da Cordes em uma área específica desinada às avaliações de usuários.
+O diagrama abaixo representa o processo:
+
+![Avaliação_Diagrama](https://github.com/user-attachments/assets/bab49f88-1405-478b-890e-4ea6810b88c2)
+
+
