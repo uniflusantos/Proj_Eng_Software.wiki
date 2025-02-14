@@ -1,6 +1,8 @@
 
 ![Cordes-removebg-preview](https://github.com/user-attachments/assets/fc0a3baa-1c71-439e-9d03-6ef5aed97dff)
 
+1. #o-que-é-o-Cordes
+
 # O que é o Cordes?
 
 O Cordes é um software que visa oferecer a empresas uma maneira simples e direta de digitalizar seus negócios, dispondo de um menu com diversas funções que vão desde a digitalização de documentos até a criação de sites e menus interativos.
@@ -23,7 +25,7 @@ O diagrama abaixo representa o processo:
 
 ![Suporte_Diagrama](https://github.com/user-attachments/assets/dce94567-ed3a-4c4f-85ff-0fa6cc20f912)
 
-#Avaliação do software
+# Avaliação do software
 
 Após 30 dias de uso, o cliente receberá um email com um formulário solicitando uma avaliação do software, permitindo ao cliente fornecer feedback à equipe do Cordes sobre as funcionalidades do software e incluir comentários personalizados, possibilitando assim que o software seja melhorado a partir do feedback dos clientes. Todas as avaliações são publicadas no site oficial da Cordes em uma área específica desinada às avaliações de usuários.
 O diagrama abaixo representa o processo:
