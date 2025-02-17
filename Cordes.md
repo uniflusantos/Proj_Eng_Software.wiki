@@ -9,7 +9,9 @@ O Cordes é um software que visa oferecer a empresas uma maneira simples e diret
 
 Além dessas funcionalidades, a equipe da Cordes também fornece um serviço pago de suporte que pode ser solicitado pelo usuário, visando ajudá-lo a realizar a implementação das funções do software e digitalizar seu negócio da maneira com que preferir.
 
-# Funções que o Cordes oferece
+# Sistema de vendas do Cordes
+
+Para realizar a aquisição do software e/ou dos serviços B2B, o cliente inicialmente decide quantas licenças do software deseja adquirir e se deseja ou não adquirir os serviços B2B oferecidos pela equipe do Cordes. Caso opte somente pela licença do software, sem a implementação dos serviços B2B, o serviço de processamento do pagamento será iniciado a partir das informações fornecidas pelo cliente.
 
 # Como se cadastrar no sistema do Cordes
 
@@ -18,7 +20,7 @@ O diagrama abaixo representa o processo:
 
 ![Cadastro_Diagrama](https://github.com/user-attachments/assets/edacbd82-8884-4583-91bb-6c20f1aec2d5)
 
-#Sistema de Suporte da Cordes
+# Sistema de Suporte do Cordes
 
 Caso o cliente encontre qualquer problema durante o uso do software ou deseje solucionar qualquer dúvida, a equipe da Cordes estará disponível para contato a partir do site oficial da Cordes. Após solicitar o suporte, o cliente preencherá um formulário indicando qual o seu problema ou dúvida e de que tipo de ajuda precisa. A equipe da Cordes irá avaliar o formulário e entrar em contato com o cliente para a resolução do problema, contato que será mantido até que o cliente dê seu problema como resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
 O diagrama abaixo representa o processo:
