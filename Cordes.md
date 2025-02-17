@@ -2,8 +2,8 @@
 ![Cordes-removebg-preview](https://github.com/user-attachments/assets/fc0a3baa-1c71-439e-9d03-6ef5aed97dff)
 
 [1.O que é o Cordes?](#o-que-é-o-Cordes)
-[2. Como se cadastrar no sistema do Cordes?] (#como-se-cadastrar-no-sistema-do-Cordes)
-[3. Sistema de vendas do Cordes] (#sistema-de-vendas-do-Cordes)
+[2. Como se cadastrar no sistema do Cordes?](#como-se-cadastrar-no-sistema-do-Cordes)
+[3. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
 
 # O que é o Cordes?
 
