@@ -11,7 +11,13 @@ Além dessas funcionalidades, a equipe da Cordes também fornece um serviço pag
 
 # Sistema de vendas do Cordes
 
-Para realizar a aquisição do software e/ou dos serviços B2B, o cliente inicialmente decide quantas licenças do software deseja adquirir e se deseja ou não adquirir os serviços B2B oferecidos pela equipe do Cordes. Caso opte somente pela licença do software, sem a implementação dos serviços B2B, o serviço de processamento do pagamento será iniciado a partir das informações fornecidas pelo cliente.
+Para realizar a aquisição do software e/ou dos serviços B2B, o cliente inicialmente decide quantas licenças do software deseja adquirir e se deseja ou não adquirir os serviços B2B oferecidos pela equipe do Cordes. 
+Caso opte somente pela licença do software, sem a implementação dos serviços B2B, o cliente deve entrar com as informações de pagamento e, caso essas sejam válidas, ocorrerá a disponibilização da licença e o usuário estará livre para começar a utilizar o software.
+Caso opte pela licença com o serviço de implementação, a equipe do Cordes entrará em contato com o cliente para estabelecer as condições do contrato de implementação de serviços. O cliente poderá avaliar o contrato escolhendo entre aceitá-lo ou não, caso o cliente recuse o contrato, poderá escolher se deseja continuar com o contato com a empresa para o estabelecimento de um contrato melhor ou não. Caso aceite, a equipe entrará em contato para reestipulação do contrato que será submetido ao mesmo processo de aceitação pelo cliente. Caso recuse, o processo será finalizado. Uma vez que o cliente tenha aceitado o contrato, deverá entrar com suas informações de pagamento, e, caso essas sejam válidas, as licenças serão disponibilizadas e a equipe irá iniciar o processo de implementação dos serviços.
+Caso as informações de pagamento fornecidas pelo cliente não sejam válidas, elas serão pedidas novamente.
+
+O diagrama abaixo representa todos os processos:
+![Vendas_Diagrama](https://github.com/user-attachments/assets/44cf03f3-55ea-46af-a6d9-07b9ecff83b7)
 
 # Como se cadastrar no sistema do Cordes
 
