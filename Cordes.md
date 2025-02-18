@@ -85,5 +85,8 @@ O diagrama abaixo representa o processo:
 # Cancelamento de licença
 
 Para o cliente cancelar a licença no Cordes, basta solicitar o cancelamento por meio do site oficial, estando logado em sua conta. O sistema irá validar se a conta em questão possui licença e se a licença inclui os serviços B2B ou não. Em caso de não incluir, será enviado um email de confirmação para o cliente, perguntando se deseja realmente cancelar sua licença, e, em caso de confirmação, a licença será imediatamente cancelada. Em caso de possuir a implementação dos serviços B2B, a equipe do Cordes entrará em contato com o cliente para determinar a melhor solução para o problema. Caso o cliente deseje continuar com o cancelamento da licença, ela será cancelada e os serviços de implementação serão imediatamente cessados.
+O diagrama abaixo representa o processo:
 
+
+![Cancelamento_Diagrama](https://github.com/user-attachments/assets/ea9b9bd0-56df-47a9-b49f-ff343cb2ebd2)
 
