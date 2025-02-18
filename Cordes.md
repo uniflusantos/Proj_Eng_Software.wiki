@@ -29,15 +29,9 @@ Além dessas funcionalidades, a equipe da Cordes também fornece um serviço pag
 
 - Criação de websites
 
-- Plataforma de e-commerce, com criação de lojas e catalogos online
-
 - Armazenamento e gestão de dados e documentos
 
-- Chatbots para atendimento automático de clientes
-
 - Ferramentas para monitoramento de processos
-
-- APIs para integrar dados de diversas fontes
 
 - Ferramentas para gestão financeira
 
