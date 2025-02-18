@@ -13,6 +13,8 @@
 
 [7. Avaliação do Software](#avaliação-do-software)
 
+[8. Faturamento](#faturamento)
+
 # O que é o Cordes?
 
 O Cordes é um software que visa oferecer a empresas uma maneira simples e direta de digitalizar seus negócios, dispondo de um menu com diversas funções que vão desde a digitalização de documentos até a criação de sites e menus interativos.
@@ -70,5 +72,13 @@ Após 30 dias de uso, o cliente receberá um email com um formulário solicitand
 O diagrama abaixo representa o processo:
 
 ![Avaliação_Diagrama](https://github.com/user-attachments/assets/bab49f88-1405-478b-890e-4ea6810b88c2)
+
+# Faturamento
+
+O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação.
+O diagrama abaixo representa o processo:
+
+![Faturamento_Diagrama](https://github.com/user-attachments/assets/b14c9bd3-83de-4dd6-88b1-419ad21c330f)
+
 
 
