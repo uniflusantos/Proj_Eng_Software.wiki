@@ -3,6 +3,8 @@
 
 [1.O que é o Cordes?](#o-que-é-o-Cordes)
 
+[2. Funções que o Cordes oferece](#funções-que-o-Cordes-oferece)
+
 [3. Como se cadastrar no sistema do Cordes?](#como-se-cadastrar-no-sistema-do-Cordes)
 
 [4. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
@@ -16,6 +18,26 @@
 O Cordes é um software que visa oferecer a empresas uma maneira simples e direta de digitalizar seus negócios, dispondo de um menu com diversas funções que vão desde a digitalização de documentos até a criação de sites e menus interativos.
 
 Além dessas funcionalidades, a equipe da Cordes também fornece um serviço pago de suporte que pode ser solicitado pelo usuário, visando ajudá-lo a realizar a implementação das funções do software e digitalizar seu negócio da maneira com que preferir.
+
+#Funções que o Cordes oferece
+
+- Digitalização de documentos
+
+- Criação de websites
+
+- Plataforma de e-commerce, com criação de lojas e catalogos online
+
+- Armazenamento e gestão de dados e documentos
+
+- Chatbots para atendimento automático de clientes
+
+- Ferramentas para monitoramento de processos
+
+- APIs para integrar dados de diversas fontes
+
+- Ferramentas para gestão financeira
+
+- Segurança
 
 # Como se cadastrar no sistema do Cordes
 
