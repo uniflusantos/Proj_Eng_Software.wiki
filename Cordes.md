@@ -3,9 +3,13 @@
 
 [1.O que é o Cordes?](#o-que-é-o-Cordes)
 
-[2. Como se cadastrar no sistema do Cordes?](#como-se-cadastrar-no-sistema-do-Cordes)
+[3. Como se cadastrar no sistema do Cordes?](#como-se-cadastrar-no-sistema-do-Cordes)
 
-[3. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
+[4. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
+
+[6. Sistema de suporte do Cordes] (#sistema-de-suporte-do-Cordes)
+
+[7. Avaliação do Software] (#avaliação-do-software)
 
 # O que é o Cordes?
 
@@ -31,7 +35,7 @@ O diagrama abaixo representa todos os processos:
 ![Vendas_Diagrama](https://github.com/user-attachments/assets/44cf03f3-55ea-46af-a6d9-07b9ecff83b7)
 
 
-# Sistema de Suporte do Cordes
+# Sistema de suporte do Cordes
 
 Caso o cliente encontre qualquer problema durante o uso do software ou deseje solucionar qualquer dúvida, a equipe da Cordes estará disponível para contato a partir do site oficial da Cordes. Após solicitar o suporte, o cliente preencherá um formulário indicando qual o seu problema ou dúvida e de que tipo de ajuda precisa. A equipe da Cordes irá avaliar o formulário e entrar em contato com o cliente para a resolução do problema, contato que será mantido até que o cliente dê seu problema como resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
 O diagrama abaixo representa o processo:
