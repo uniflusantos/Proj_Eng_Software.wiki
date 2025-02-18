@@ -15,7 +15,7 @@
 
 [8. Faturamento](#faturamento)
 
-[9. Cancelamento de licença)(#cancelamento-de-licenca)
+[9. Cancelamento de licença](#cancelamento-de-licença)
 
 # O que é o Cordes?
 
