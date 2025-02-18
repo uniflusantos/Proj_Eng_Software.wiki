@@ -7,9 +7,9 @@
 
 [4. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
 
-[6. Sistema de suporte do Cordes] (#sistema-de-suporte-do-Cordes)
+[6. Sistema de suporte do Cordes](#sistema-de-suporte-do-Cordes)
 
-[7. Avaliação do Software] (#avaliação-do-software)
+[7. Avaliação do Software](#avaliação-do-software)
 
 # O que é o Cordes?
 
