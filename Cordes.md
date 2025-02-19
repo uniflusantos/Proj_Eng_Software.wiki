@@ -23,6 +23,8 @@ O Cordes é um software que visa oferecer a empresas uma maneira simples e diret
 
 Além dessas funcionalidades, a equipe da Cordes também fornece um serviço pago de suporte que pode ser solicitado pelo usuário, visando ajudá-lo a realizar a implementação das funções do software e digitalizar seu negócio da maneira com que preferir.
 
+Curiosidade: O nome Cordes é inspirado na antiga cidade francesa Cordes-sur-ciel, historicamente reconhecida por inovações na prática do comércio.
+
 # Funções que o Cordes oferece
 
 - Digitalização de documentos
