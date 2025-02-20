@@ -44,8 +44,8 @@ Curiosidade: O nome Cordes é inspirado na antiga cidade francesa Cordes-sur-cie
 # Como se cadastrar no sistema do Cordes
 
 O primeiro passo para adquirir o Cordes é criar uma conta no sistema da Cordes. Basta o cliente acessar a página inicial do site da Cordes e clicar no botão "Criar Conta". Será solicitado ao cliente seu email e a criação de uma senha. Após a entrada dessas informações por parte do cliente, o sistema irá avaliá-las e, caso as informações sejam válidas, enviará um email de confirmação ao cliente. Após a confirmação no email pelo cliente, sua conta estará registrada no sistema. Caso as informações fornecidas pelo cliente não sejam válidas, o sistema irá solicitá-las novamente.
-O diagrama abaixo representa o processo:
 
+O diagrama abaixo representa o processo:
 ![Cadastro_Diagrama](https://github.com/user-attachments/assets/edacbd82-8884-4583-91bb-6c20f1aec2d5)
 
 # Sistema de vendas do Cordes
@@ -81,7 +81,7 @@ O diagrama abaixo representa o processo:
 
 # Faturamento
 
-O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação.
+O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação. Após o cliente realizar a compra de sua licença, o pagamento é processado pelo sistema, e, caso seja aprovado, o valor é somado no faturamento. Subtraindo os custos de operação, manutenção, equipe e quaisquer outros custos necessários, obtemos o lucro.
 
 O diagrama abaixo representa o processo:
 ![Faturamento_Diagrama](https://github.com/user-attachments/assets/b14c9bd3-83de-4dd6-88b1-419ad21c330f)
