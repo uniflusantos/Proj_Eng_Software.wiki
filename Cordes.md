@@ -56,6 +56,11 @@ Caso as informações de pagamento fornecidas pelo cliente não sejam válidas, 
 O diagrama abaixo representa todos os processos:
 ![Vendas_Diagrama](https://github.com/user-attachments/assets/44cf03f3-55ea-46af-a6d9-07b9ecff83b7)
 
+# Sistema de implementação de serviços do Cordes
+
+Além de todas as funções disponíveis para uso do cliente a partir da plataforma, o Cordes também disponibiliza um serviço de implementação oferecida pela equipe da própria empresa. Esse serviço busca suprir todas as necessidades do cliente a partir das funções da plataforma e auxiliar em tarefas mais complexas. A princípio, a equipe do Cordes estabelece o escopo do contrato de prestação de serviços juntamente ao cliente até que o contrato seja aprovado pelo mesmo. Uma vez aprovado, a Cordes define a equipe (recursos humanos) necessária para realizar a implementação estabelecida no contrato e, a partir daí, inicia as atividades seguindo a metodologia ágil Scrum. Após o desenvolvimento do escopo inicial, o cliente poderá avaliar a implementação até o presente momento, compartilhando sua visão sobre os processos que será levada em consideração pela equipe para a continuação da implementação. A equipe então segue a implementação, realizando os ajustes que possam ter sido apontados pelo cliente e, a partir daí, a cada 25% da implementação que seja concluída, o cliente novamente avaliará o estado atual da implementação até que o serviço seja finalizado. Uma vez que a implementação tenha terminado, o cliente receberá a entrega e poderá realizar o feedback do serviço oferecido pela empresa.
+O diagrama abaixo representa o processo:
+![Implementação_Diagrama](https://github.com/user-attachments/assets/473dae7d-5c38-4d3c-b2e4-172a01c412eb)
 
 # Sistema de suporte do Cordes
 
