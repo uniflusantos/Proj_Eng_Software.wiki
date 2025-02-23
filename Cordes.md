@@ -21,25 +21,38 @@
 
 # O que é o Cordes?
 
-O Cordes é um software que visa oferecer a empresas uma maneira simples e direta de digitalizar seus negócios, dispondo de um menu com diversas funções que vão desde a digitalização de documentos até a criação de sites e menus interativos.
-
-Além dessas funcionalidades, a equipe da Cordes também fornece um serviço pago de suporte que pode ser solicitado pelo usuário, visando ajudá-lo a realizar a implementação das funções do software e digitalizar seu negócio da maneira com que preferir.
+O Cordes é um software que busca oferecer uma plataforma para que pequenos negócios, principalmente comércios, transformem seu negócio digitalmente, fornecendo funcionalidades que abrangem desde a gestão de clientes, até visualizações de dados
 
 Curiosidade: O nome Cordes é inspirado na antiga cidade francesa Cordes-sur-ciel, historicamente reconhecida por inovações na prática do comércio.
 
-# Funções que o Cordes oferece
+# Paradigma de funcionamento
 
-- Digitalização de documentos
+Dados devem ser armazenados localmente, funcionalidades devem rodar localmente. contato mínimo com servidores externos.
 
-- Criação de websites
+# Funcionalidades
 
-- Armazenamento e gestão de dados e documentos
+## 1. Armazenamento local
 
-- Ferramentas para monitoramento de processos
+- Sistema de armazenamento de dados que permita que o cliente guarde seus dados localmente.  
 
-- Ferramentas para gestão financeira
+## 2. Gerenciamento de clientes
 
-- Segurança
+- Usa o sistema de armazenamento local para armazenar dados de clientes (ex: informações de contato, histórico de compras, preferências, etc.).  
+- **Programa de fidelidade:** módulo do programa dedicado para gerenciar um sistema de recompensas a clientes regulares.  
+
+## 3. Gerenciamento de inventário
+
+- Usa o sistema de armazenamento local para armazenar informações de inventário (quantidades e entradas/saídas).  
+- **Código de barras:** módulo do programa que permite ao usuário usar um browser no celular para escanear códigos de barras dos produtos para facilitar o processo de gerenciamento do inventário.  
+
+## 4. Gerenciamento de Vendas
+
+- Usa o sistema de armazenamento local para armazenar informações das vendas realizadas.  
+- Obs: cadastro manual dos dados - usar funcionalidade do **código de barras** para registrar as saídas envolvidas na venda, usar base de dados de clientes para incluir cliente na transação.  
+
+## 5. Sistema de análises (analytics)
+
+- **Visualização de dados:** módulo do programa dedicado para que o usuário possa gerar visualizações (gráficos/dashboards) a partir dos dados na base de dados local.
 
 # Como se cadastrar no sistema do Cordes
 
