@@ -3,7 +3,7 @@
 
 [1.O que é o Cordes?](#o-que-é-o-Cordes)
 
-[2. Funções que o Cordes oferece](#funções-que-o-Cordes-oferece)
+[2. Funcionalidades](#Funcionalidades)
 
 [3. Como se cadastrar no sistema do Cordes?](#como-se-cadastrar-no-sistema-do-Cordes)
 
