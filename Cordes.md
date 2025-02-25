@@ -83,7 +83,7 @@ O diagrama abaixo representa o processo:
 Caso o cliente encontre qualquer problema durante o uso do software ou deseje solucionar qualquer dúvida, a equipe da Cordes estará disponível para contato a partir do site oficial da Cordes. Após solicitar o suporte, o cliente preencherá um formulário indicando qual o seu problema ou dúvida e de que tipo de ajuda precisa. A equipe da Cordes irá avaliar o formulário e entrar em contato com o cliente para a resolução do problema, contato que será mantido até que o cliente dê seu problema como resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
 
 O diagrama abaixo representa o processo:
-![Suporte_Diagrama](https://github.com/user-attachments/assets/dce94567-ed3a-4c4f-85ff-0fa6cc20f912)
+![Suporte_Diagrama](https://github.com/user-attachments/assets/3dec618e-626d-4210-aba0-4de94247c847)
 
 # Avaliação do software
 
