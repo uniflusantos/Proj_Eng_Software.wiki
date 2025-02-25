@@ -27,7 +27,7 @@ Curiosidade: O nome Cordes é inspirado na antiga cidade francesa Cordes-sur-cie
 
 # Paradigma de funcionamento
 
-Dados devem ser armazenados localmente, funcionalidades devem rodar localmente. contato mínimo com servidores externos.
+Dados devem ser armazenados localmente, funcionalidades devem rodar localmente, contato mínimo com servidores externos.
 
 # Funcionalidades
 
