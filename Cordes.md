@@ -92,4 +92,194 @@ Para o cliente cancelar a licença no Cordes, basta solicitar o cancelamento por
 O diagrama abaixo representa o processo:
 ![Cancelamento_Diagrama](https://github.com/user-attachments/assets/ac68d02e-b6b0-4911-ace1-e0bd4ddbc90f)
 
+# Parte 2
+
+# Modelo de processo de software
+
+Como modeo de processo de software, escolhemos implementar no Cordes o Kanban
+
+# Stakeholders
+
+Do lado do cliente:
+-Donos de comércios: São os clientes de fato do Cordes, os compradores dos
+serviços/licenças.
+-Funcionários dos comércios: Serão os operadores do software, que vão interagir com o
+serviço no dia a dia (ex: operadores de caixa, gerentes, vendedores).
+-Clientes dos comércios: Serão ultimamente beneficiados pelo Cordes, uma vez que a
+mudanca nas operações do comércio podem melhorar tanto os preços como a qualidade do
+serviço.
+-Analistas de dados: Utilizarão os dados coletados para obter insights para os comércios
+
+Do lado do Cordes
+-Equipe de Implementação Suporte e Desenvolvimento: Responsáveis pela melhoria
+contínua do produto, além de realizar as entregas do serviço de implementação e solucionar os
+casos de suporte.
+-Equipe de Vendas e Marketing: Responsáveis por identificar novas opotunidades,
+apresentar o software para os possíveis novos clientes, além de coletar e analisar o feedback.
+
+# Coleta de requisitos
+
+Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. Como a performance do Cordes depende diretamente da experiência do usuário, da praticidade que o usuário terá para operá-lo e da efetividade de seus processos, decidimos que a criação de um protótipo para receber feedback dos usuários e moldar a plataforma com base no mesmo. Paralelamente, o brainstorming nos permite explorar diversas ideias para implementação e melhora dos processos do Cordes.
+
+# Requisitos Funcionais
+
+Sistema - Site do Cordes e lado administrativo
+Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+
+1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente
+logar em sua conta cadastrada.
+
+2. O sistema deve apresentar ao usuário todas as funcionalidades do software.
+
+3. O sistema deve permitir que o usuário realize a aquisição da licença do software aceitando diversas formas de pagamento
+
+4. O sistema deve permitir que o usuário realize o cancelamento  da licença do software a qualquer momento.
+
+5. O sistema deve permitir que o usuário realize a avaliação do software a partir de 30 dias após a aquisição da licença.
+
+6. O sistema deve enviar invoices ao usuário sempre que for realizada uma cobrança.
+
+7. O webapp deve permitir que o usuário entre com os dados e informações que deseja
+armazenar em nuvem.
+
+8. O webapp deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
+
+9. O webapp deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
+
+10. O webapp deve permitir que o usuário realize pesquisas nos registros armazenados,
+facilitando a identificação específica de vendas, produtos e clientes.
+
+11. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário.
+
+# Requisitos Não Funcionais
+
+Sistema - Site do Cordes e lado administrativo
+Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+
+As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
+
+As interfaces do site deverão ser responsivas, se adaptando a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...)
+
+Todas as informações fornecidas pelo usuário (tanto para o sistema quanto armazenadas em nuvem no software) serão protegidas com criptografia de ponta a ponta.
+
+Tanto o site, quanto o web app em si serão desenvolvidos utilizando o seguinte stack: Next.JS (typescript), Tailwind CSS, Shadcn, Vercel, Supabase.
+
+O web app e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para
+manutenção e tratamento de erros) do tempo.
+
+A arquitetura do projeto deve estar preparada para um aumento no volume de operações sem comprometer a performance.
+
+O projeto deve utilizar padrões de documentação e código para permitir manutenções e
+atualizações mais fáceis e estáveis.
+
+O app deve ser facilmente implantado em difrerentes ambientes de infraestrutura, além de poder ser operado independentemente da plataforma (Windows, Linux, MacOS etc.).
+
+# Regras de Negócio:
+
+1. O usuário só deve conseguir completar o cadastro se tiver fornecido um endereço de email válido.
+
+2. O usuário só deve conseguir completar a aquisição da licença se tiver entrado com informações de pagamento válidas
+
+3. O usuário só deve conseguir realizar o cancelamento da licença caso possua uma licença ativa.
+
+4. O usuário só deve conseguir realizar a avaliação do software a partir de 30 dias da aquisição de sua licença.
+
+5. O usuário só deve conseguir realizar o gerenciamento das informações se possuir dados armazenados na nuvem.
+
+6. O sistema só deve realizar a cobrança da renovação da licensa do usuário após 30 dias
+
+# Protótipo das Interfaces
+
+# Histórias de Usuário
+
+Hist 01: Como cliente, quero poder me cadastrar a partir de um login e senha e subsequentemente poder logar na minha conta cadastrada para assim realizar a compra das licença do webapp
+
+Critérios de aceite:
+- Email válido 
+
+Hist 02: Como cliente, quero poder realizar a aquisição da licença por uma forma de pagamento para poder utilizar o webapp
+
+Critérios de aceite:
+- Cliente deve estar logado
+- Forma de pagamento deve ser válida
+- Dados de pagamentos devem ser válidos
+- Sistema deve enviar invoice ao cliente após a compra ser realizada com sucesso
+
+Cenário: Comprar a licença
+Dado que o usuário esteja logado
+Quando clicar na opção "Comprar"
+E entrar com sua forma de pagamento e dados de pagamento
+E o sistema validar essas informações
+Então o cliente deve receber a licença do webapp e um invoice de pagamento
+
+
+
+Hist 03: Como usuário, quero poder cancelar minha licença do webapp a qualquer momento
+
+Critérios de avaliação
+- Usuário deve estar logado
+- Usuário deve possuir uma licença válida do webapp
+
+Cenário: Cancelamento de licença
+Dado que o usuário possua uma licença válida do webapp
+Quando ele solicitar o cancelamento no site
+E confirmar o email enviado pelo sistema
+Então a licença deve ser cancelada
+
+Hist 04: Como usuário, quero poder realizar a avaliação do software assim que possível para que minha avaliação fique visível no sistema
+
+Critérios de avaliação:
+- Usuário deve possuir uma licença válida por pelo menos 30 dias
+
+Cenário: Avaliação do software
+Dado que o usuário possua uma licença válida do softwre por pelo menos 30 dias
+E receber o email com o formulário solicitando a avaliação
+Quando enviar o formulário preenchido com sua avaliação
+Então a avaliação deve ser publicada automaticamente no site do Cordes
+
+Hist 05: Como usuário, quero receber invoices da empresa sempre que for realizada uma cobrança
+
+Critérios de avaliação:
+- Usuário deve ser cliente da empresa
+- Pagamento deverá ser validado
+
+Cenário: Envio de invoices
+Dado que o usuário seja cliente da empresa
+Quando for realizada uma cobrança
+E essa cobrança for validada
+Então o usuário deve receber um invoice com as informações da cobrança
+
+Hist 06: Como usuário, quero poder armazenar os dados que possuo no sistema de nuvem do Cordes
+
+Critérios de avaliação:
+- Usuário deve estar logado
+- Usuário deve possuir uma licença válida do webapp
+
+Cenário: Armazenamento de informações
+Dado que o usuário esteja logado
+E possua uma licença válida do webapp
+Quando entrar com as informações que deseja armazenar em nuvem
+Então essas informações devem ser salvas no sistema de nuvem do Cordes e estarem disponíveis para uso por parte do usuário
+
+Hist 07: Como usuário, quero poder realizar o gerenciamento (CRUD) das informações e dados que possuo armazenados na nuvem.
+
+Critérios de avaliação:
+- Usuário deve estar logado
+- Usuário deve possuir uma licença válida do webapp
+- Usuário deve possuir informações armazenadas na nuvem
+
+Cenário: Gerenciamento das informações
+Dado que o usuário esteja logado,
+Possua uma licença válida do webapp
+E possua informações armazenadads na nuvem
+Quando acessar as opções de gerenciamento de informações
+Então deve ser possível utilizar de todas as opções de gerenciamento que o Cordes dispõe
+
+
+
+
+
+
+
+
 
