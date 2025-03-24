@@ -58,13 +58,11 @@ O diagrama abaixo representa o processo:
 
 # Sistema de vendas do Cordes
 
-Para realizar a aquisição do software e/ou dos serviços B2B, o cliente inicialmente decide quantas licenças do software deseja adquirir e se deseja ou não adquirir os serviços B2B oferecidos pela equipe do Cordes. 
-Caso opte somente pela licença do software, sem a implementação dos serviços B2B, o cliente deve entrar com as informações de pagamento e, caso essas sejam válidas, ocorrerá a disponibilização da licença e o usuário estará livre para começar a utilizar o software.
-Caso opte pela licença com o serviço de implementação, a equipe do Cordes entrará em contato com o cliente para estabelecer as condições do contrato de implementação de serviços. O cliente poderá avaliar o contrato escolhendo entre aceitá-lo ou não, caso o cliente recuse o contrato, poderá escolher se deseja continuar com o contato com a empresa para o estabelecimento de um contrato melhor ou não. Caso aceite, a equipe entrará em contato para reestipulação do contrato que será submetido ao mesmo processo de aceitação pelo cliente. Caso recuse, o processo será finalizado. Uma vez que o cliente tenha aceitado o contrato, deverá entrar com suas informações de pagamento, e, caso essas sejam válidas, as licenças serão disponibilizadas e a equipe irá iniciar o processo de implementação dos serviços.
+Para realizar a aquisição da licença do webapp, basta o cliente entrar com as informações de pagamento e, caso essas sejam válidas, ocorrerá a disponibilização da licença e o usuário estará livre para começar a utilizar o webapp.
 Caso as informações de pagamento fornecidas pelo cliente não sejam válidas, elas serão pedidas novamente.
 
 O diagrama abaixo representa todos os processos:
-![Vendas_Diagrama](https://github.com/user-attachments/assets/44cf03f3-55ea-46af-a6d9-07b9ecff83b7)
+![Vendas_Diagrama](https://github.com/user-attachments/assets/b4006ea8-ebcd-414a-82a5-b0aada7abca4)
 
 # Sistema de suporte do Cordes
 
@@ -85,12 +83,13 @@ O diagrama abaixo representa o processo:
 O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação. Após o cliente realizar a compra de sua licença, o pagamento é processado pelo sistema, e, caso seja aprovado, o valor é somado no faturamento.
 
 O diagrama abaixo representa o processo:
-![Faturamento_Diagrama](https://github.com/user-attachments/assets/b14c9bd3-83de-4dd6-88b1-419ad21c330f)
+![Faturamento_Diagrama](https://github.com/user-attachments/assets/0e7e7c45-1e39-44a2-a677-b3a3b53f24b7)
 
 # Cancelamento de licença
 
-Para o cliente cancelar a licença no Cordes, basta solicitar o cancelamento por meio do site oficial, estando logado em sua conta. O sistema irá validar se a conta em questão possui licença e se a licença inclui os serviços B2B ou não. Em caso de não incluir, será enviado um email de confirmação para o cliente, perguntando se deseja realmente cancelar sua licença, e, em caso de confirmação, a licença será imediatamente cancelada. Em caso de possuir a implementação dos serviços B2B, a equipe do Cordes entrará em contato com o cliente para determinar a melhor solução para o problema. Caso o cliente deseje continuar com o cancelamento da licença, ela será cancelada e os serviços de implementação serão imediatamente cessados.
+Para o cliente cancelar a licença no Cordes, basta solicitar o cancelamento por meio do site oficial, estando logado em sua conta. O sistema irá validar se a conta em questão possui licença. Caso seja validado, será enviado um email de confirmação para o cliente, perguntando se deseja realmente cancelar sua licença, e, em caso de confirmação, a licença será imediatamente cancelada.
 
 O diagrama abaixo representa o processo:
-![Cancelamento_Diagrama](https://github.com/user-attachments/assets/ea9b9bd0-56df-47a9-b49f-ff343cb2ebd2)
+![Cancelamento_Diagrama](https://github.com/user-attachments/assets/ac68d02e-b6b0-4911-ace1-e0bd4ddbc90f)
+
 
