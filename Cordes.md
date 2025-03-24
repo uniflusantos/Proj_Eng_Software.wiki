@@ -9,15 +9,13 @@
 
 [4. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
 
-[5. Sistema de implementação de serviços do Cordes](#sistema-de-implementação-de-serviços-do-Cordes)
+[5. Sistema de suporte do Cordes](#sistema-de-suporte-do-Cordes)
 
-[6. Sistema de suporte do Cordes](#sistema-de-suporte-do-Cordes)
+[6. Avaliação do Software](#avaliação-do-software)
 
-[7. Avaliação do Software](#avaliação-do-software)
+[7. Faturamento](#faturamento)
 
-[8. Faturamento](#faturamento)
-
-[9. Cancelamento de licença](#cancelamento-de-licença)
+[8. Cancelamento de licença](#cancelamento-de-licença)
 
 # O que é o Cordes?
 
@@ -31,24 +29,21 @@ Dados devem ser armazenados localmente, funcionalidades devem rodar localmente, 
 
 # Funcionalidades
 
-## 1. Armazenamento local
+## 1. Armazenamento em nuvem
 
-- Sistema de armazenamento de dados que permita que o cliente guarde seus dados localmente.  
+- Sistema de armazenamento de dados que permita que o cliente guarde seus dados em nuvem.  
 
 ## 2. Gerenciamento de clientes
 
-- Usa o sistema de armazenamento local para armazenar dados de clientes (ex: informações de contato, histórico de compras, preferências, etc.).  
-- **Programa de fidelidade:** módulo do programa dedicado para gerenciar um sistema de recompensas a clientes regulares.  
+- Utiliza o sistema de armazenamento em nuvem para armazenar dados de clientes (ex: informações de contato, histórico de compras, preferências, etc.).  
 
 ## 3. Gerenciamento de inventário
 
-- Usa o sistema de armazenamento local para armazenar informações de inventário (quantidades e entradas/saídas).  
-- **Código de barras:** módulo do programa que permite ao usuário usar um browser no celular para escanear códigos de barras dos produtos para facilitar o processo de gerenciamento do inventário.  
+- Utiliza o sistema de armazenamento em nuvem para armazenar informações de inventário (quantidades e entradas/saídas).  
 
 ## 4. Gerenciamento de Vendas
 
-- Usa o sistema de armazenamento local para armazenar informações das vendas realizadas.  
-- Obs: cadastro manual dos dados - usar funcionalidade do **código de barras** para registrar as saídas envolvidas na venda, usar base de dados de clientes para incluir cliente na transação.  
+- Utiliza o sistema de armazenamento em nuvem para armazenar informações das vendas realizadas.  
 
 ## 5. Sistema de análises (analytics)
 
@@ -71,13 +66,6 @@ Caso as informações de pagamento fornecidas pelo cliente não sejam válidas, 
 O diagrama abaixo representa todos os processos:
 ![Vendas_Diagrama](https://github.com/user-attachments/assets/44cf03f3-55ea-46af-a6d9-07b9ecff83b7)
 
-# Sistema de implementação de serviços do Cordes
-
-Além de todas as funções disponíveis para uso do cliente a partir da plataforma, o Cordes também disponibiliza um serviço de implementação oferecida pela equipe da própria empresa. Esse serviço busca suprir todas as necessidades do cliente a partir das funções da plataforma e auxiliar em tarefas mais complexas. A princípio, a equipe do Cordes estabelece o escopo do contrato de prestação de serviços juntamente ao cliente até que o contrato seja aprovado pelo mesmo. Uma vez aprovado, a Cordes define a equipe (recursos humanos) necessária para realizar a implementação estabelecida no contrato e, a partir daí, inicia as atividades seguindo a metodologia ágil Scrum. Após o desenvolvimento do escopo inicial, o cliente poderá avaliar a implementação até o presente momento, compartilhando sua visão sobre os processos que será levada em consideração pela equipe para a continuação da implementação. A equipe então segue a implementação, realizando os ajustes que possam ter sido apontados pelo cliente e, a partir daí, a cada 25% da implementação que seja concluída, o cliente novamente avaliará o estado atual da implementação até que o serviço seja finalizado. Uma vez que a implementação tenha terminado, o cliente receberá a entrega e poderá realizar o feedback do serviço oferecido pela empresa.
-
-O diagrama abaixo representa o processo:
-![Implementação_Diagrama](https://github.com/user-attachments/assets/473dae7d-5c38-4d3c-b2e4-172a01c412eb)
-
 # Sistema de suporte do Cordes
 
 Caso o cliente encontre qualquer problema durante o uso do software ou deseje solucionar qualquer dúvida, a equipe da Cordes estará disponível para contato a partir do site oficial da Cordes. Após solicitar o suporte, o cliente preencherá um formulário indicando qual o seu problema ou dúvida e de que tipo de ajuda precisa. A equipe da Cordes irá avaliar o formulário e entrar em contato com o cliente para a resolução do problema, contato que será mantido até que o cliente dê seu problema como resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
@@ -94,7 +82,7 @@ O diagrama abaixo representa o processo:
 
 # Faturamento
 
-O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação. Após o cliente realizar a compra de sua licença, o pagamento é processado pelo sistema, e, caso seja aprovado, o valor é somado no faturamento. Subtraindo os custos de operação, manutenção, equipe e quaisquer outros custos necessários, obtemos o lucro.
+O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação. Após o cliente realizar a compra de sua licença, o pagamento é processado pelo sistema, e, caso seja aprovado, o valor é somado no faturamento.
 
 O diagrama abaixo representa o processo:
 ![Faturamento_Diagrama](https://github.com/user-attachments/assets/b14c9bd3-83de-4dd6-88b1-419ad21c330f)
