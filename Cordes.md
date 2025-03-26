@@ -160,26 +160,26 @@ facilitando a identificação específica de vendas, produtos e clientes.
 
 # Requisitos Não Funcionais
 
-Sistema - Site do Cordes e lado administrativo
+1. Sistema - Site do Cordes e lado administrativo
 Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
-As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
+2. As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
 
-As interfaces do site deverão ser responsivas, se adaptando a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...)
+3. As interfaces do site deverão ser responsivas, se adaptando a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...)
 
-Todas as informações fornecidas pelo usuário (tanto para o sistema quanto armazenadas em nuvem no software) serão protegidas com criptografia de ponta a ponta.
+4. Todas as informações fornecidas pelo usuário (tanto para o sistema quanto armazenadas em nuvem no software) serão protegidas com criptografia de ponta a ponta.
 
-Tanto o site, quanto o web app em si serão desenvolvidos utilizando o seguinte stack: Next.JS (typescript), Tailwind CSS, Shadcn, Vercel, Supabase.
+5. Tanto o site, quanto o web app em si serão desenvolvidos utilizando o seguinte stack: Next.JS (typescript), Tailwind CSS, Shadcn, Vercel, Supabase.
 
-O web app e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para
+6. O web app e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para
 manutenção e tratamento de erros) do tempo.
 
-A arquitetura do projeto deve estar preparada para um aumento no volume de operações sem comprometer a performance.
+7. A arquitetura do projeto deve estar preparada para um aumento no volume de operações sem comprometer a performance.
 
-O projeto deve utilizar padrões de documentação e código para permitir manutenções e
+8. O projeto deve utilizar padrões de documentação e código para permitir manutenções e
 atualizações mais fáceis e estáveis.
 
-O app deve ser facilmente implantado em difrerentes ambientes de infraestrutura, além de poder ser operado independentemente da plataforma (Windows, Linux, MacOS etc.).
+9. O app deve ser facilmente implantado em difrerentes ambientes de infraestrutura, além de poder ser operado independentemente da plataforma (Windows, Linux, MacOS etc.).
 
 # Regras de Negócio:
 
