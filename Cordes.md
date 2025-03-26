@@ -101,6 +101,7 @@ Como modeo de processo de software, escolhemos implementar no Cordes o Kanban
 # Stakeholders
 
 Do lado do cliente:
+
 -Donos de comércios: São os clientes de fato do Cordes, os compradores dos
 serviços/licenças.
 
@@ -113,10 +114,12 @@ serviço.
 
 -Analistas de dados: Utilizarão os dados coletados para obter insights para os comércios
 
-Do lado do Cordes
+Do lado do Cordes:
+
 -Equipe de Implementação Suporte e Desenvolvimento: Responsáveis pela melhoria
 contínua do produto, além de realizar as entregas do serviço de implementação e solucionar os
 casos de suporte.
+
 -Equipe de Vendas e Marketing: Responsáveis por identificar novas opotunidades,
 apresentar o software para os possíveis novos clientes, além de coletar e analisar o feedback.
 
