@@ -58,7 +58,7 @@ O diagrama abaixo representa o processo:
 
 # Sistema de vendas do Cordes
 
-Para realizar a aquisição da licença do webapp, basta o cliente entrar com as informações de pagamento e, caso essas sejam válidas, ocorrerá a disponibilização da licença e o usuário estará livre para começar a utilizar o webapp.
+Para realizar a aquisição da licença do web app, basta o cliente entrar com as informações de pagamento e, caso essas sejam válidas, ocorrerá a disponibilização da licença e o usuário estará livre para começar a utilizar o web app.
 Caso as informações de pagamento fornecidas pelo cliente não sejam válidas, elas serão pedidas novamente.
 
 O diagrama abaixo representa todos os processos:
@@ -131,7 +131,7 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 Sistema - Site do Cordes e lado administrativo
 
-Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
 1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente
 logar em sua conta cadastrada.
@@ -146,14 +146,14 @@ logar em sua conta cadastrada.
 
 6. O sistema deve enviar invoices ao usuário sempre que for realizada uma cobrança.
 
-7. O webapp deve permitir que o usuário entre com os dados e informações que deseja
+7. O web app deve permitir que o usuário entre com os dados e informações que deseja
 armazenar em nuvem.
 
-8. O webapp deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
+8. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
 
-9. O webapp deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
+9. O web app deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
 
-10. O webapp deve permitir que o usuário realize pesquisas nos registros armazenados,
+10. O web app deve permitir que o usuário realize pesquisas nos registros armazenados,
 facilitando a identificação específica de vendas, produtos e clientes.
 
 11. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário.
@@ -162,9 +162,9 @@ facilitando a identificação específica de vendas, produtos e clientes.
 
 Sistema - Site do Cordes e lado administrativo
 
-Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
-1. As interfaces tanto do site quanto do webapp do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
+1. As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
 
 2. As interfaces do site deverão ser responsivas, se adaptando a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...)
 
@@ -200,12 +200,12 @@ atualizações mais fáceis e estáveis.
 
 # Histórias de Usuário
 
-Hist 01: Como cliente, quero poder me cadastrar a partir de um login e senha e subsequentemente poder logar na minha conta cadastrada para assim realizar a compra das licença do webapp
+Hist 01: Como cliente, quero poder me cadastrar a partir de um login e senha e subsequentemente poder logar na minha conta cadastrada para assim realizar a compra das licença do web app
 
 Critérios de aceite:
 - Email válido 
 
-Hist 02: Como cliente, quero poder realizar a aquisição da licença por uma forma de pagamento para poder utilizar o webapp
+Hist 02: Como cliente, quero poder realizar a aquisição da licença por uma forma de pagamento para poder utilizar o web app
 
 Critérios de aceite:
 - Cliente deve estar logado
@@ -218,18 +218,18 @@ Dado que o usuário esteja logado
 Quando clicar na opção "Comprar"
 E entrar com sua forma de pagamento e dados de pagamento
 E o sistema validar essas informações
-Então o cliente deve receber a licença do webapp e um invoice de pagamento
+Então o cliente deve receber a licença do web app e um invoice de pagamento
 
 
 
-Hist 03: Como usuário, quero poder cancelar minha licença do webapp a qualquer momento
+Hist 03: Como usuário, quero poder cancelar minha licença do web app a qualquer momento
 
 Critérios de avaliação
 - Usuário deve estar logado
-- Usuário deve possuir uma licença válida do webapp
+- Usuário deve possuir uma licença válida do web app
 
 Cenário: Cancelamento de licença
-Dado que o usuário possua uma licença válida do webapp
+Dado que o usuário possua uma licença válida do web app
 Quando ele solicitar o cancelamento no site
 E confirmar o email enviado pelo sistema
 Então a licença deve ser cancelada
@@ -261,11 +261,11 @@ Hist 06: Como usuário, quero poder armazenar os dados que possuo no sistema de 
 
 Critérios de avaliação:
 - Usuário deve estar logado
-- Usuário deve possuir uma licença válida do webapp
+- Usuário deve possuir uma licença válida do web app
 
 Cenário: Armazenamento de informações
 Dado que o usuário esteja logado
-E possua uma licença válida do webapp
+E possua uma licença válida do web app
 Quando entrar com as informações que deseja armazenar em nuvem
 Então essas informações devem ser salvas no sistema de nuvem do Cordes e estarem disponíveis para uso por parte do usuário
 
@@ -273,12 +273,12 @@ Hist 07: Como usuário, quero poder realizar o gerenciamento (CRUD) das informa�
 
 Critérios de avaliação:
 - Usuário deve estar logado
-- Usuário deve possuir uma licença válida do webapp
+- Usuário deve possuir uma licença válida do web app
 - Usuário deve possuir informações armazenadas na nuvem
 
 Cenário: Gerenciamento das informações
 Dado que o usuário esteja logado,
-Possua uma licença válida do webapp
+Possua uma licença válida do web app
 E possua informações armazenadads na nuvem
 Quando acessar as opções de gerenciamento de informações
 Então deve ser possível utilizar de todas as opções de gerenciamento que o Cordes dispõe
