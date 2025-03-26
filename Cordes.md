@@ -103,11 +103,14 @@ Como modeo de processo de software, escolhemos implementar no Cordes o Kanban
 Do lado do cliente:
 -Donos de comércios: São os clientes de fato do Cordes, os compradores dos
 serviços/licenças.
+
 -Funcionários dos comércios: Serão os operadores do software, que vão interagir com o
 serviço no dia a dia (ex: operadores de caixa, gerentes, vendedores).
+
 -Clientes dos comércios: Serão ultimamente beneficiados pelo Cordes, uma vez que a
 mudanca nas operações do comércio podem melhorar tanto os preços como a qualidade do
 serviço.
+
 -Analistas de dados: Utilizarão os dados coletados para obter insights para os comércios
 
 Do lado do Cordes
