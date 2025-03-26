@@ -163,7 +163,7 @@ facilitando a identificação específica de vendas, produtos e clientes.
 1. Sistema - Site do Cordes e lado administrativo
 Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
-2. As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
+2. As interfaces tanto do site quanto do webapp do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
 
 3. As interfaces do site deverão ser responsivas, se adaptando a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...)
 
