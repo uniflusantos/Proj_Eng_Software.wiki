@@ -130,6 +130,7 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 # Requisitos Funcionais
 
 Sistema - Site do Cordes e lado administrativo
+
 Webapp - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
 1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente
