@@ -125,7 +125,7 @@ apresentar o software para os possíveis novos clientes, além de coletar e anal
 
 # Coleta de requisitos
 
-Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. Como a performance do Cordes depende diretamente da experiência do usuário, da praticidade que o usuário terá para operá-lo e da efetividade de seus processos, decidimos que a criação de um protótipo para receber feedback dos usuários e moldar a plataforma com base no mesmo. Paralelamente, o brainstorming nos permite explorar diversas ideias para implementação e melhora dos processos do Cordes.
+Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. Como a performance do Cordes depende diretamente da experiência do usuário, da praticidade que o usuário terá para operá-lo e da efetividade de seus processos, decidimos que a criação de um protótipo para receber feedback dos usuários e moldar a plataforma com base no mesmo seria o ideal. Paralelamente, o brainstorming nos permite explorar diversas ideias para implementação e melhora dos processos do Cordes.
 
 # Requisitos Funcionais
 
