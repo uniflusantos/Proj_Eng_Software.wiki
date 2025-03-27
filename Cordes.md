@@ -148,13 +148,13 @@ armazenar em nuvem.
 
 7. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
 
-7.1. Inventário: O usuário deve poder registrar produtos, pesquisar por produtos adicionados, editar produtos adicionados e deletar produtos adicionados.
+      7.1. Inventário: O usuário deve poder registrar produtos, pesquisar por produtos adicionados, editar produtos adicionados e deletar produtos adicionados.
 
-7.2. Vendas: O usuário deve poder registrar uma nova venda, editar uma venda já adicionada, remover uma venda já adicionada, ver a renda total de suas vendas e ver detalhes de cada venda.
+      7.2. Vendas: O usuário deve poder registrar uma nova venda, editar uma venda já adicionada, remover uma venda já adicionada, ver a renda total de suas vendas e ver detalhes de cada venda.
 
-7.3. Clientes: O usuário deve poder registrar novos clientes, editar um cliente já adicionado e remover um cliente já adicionado.
+      7.3. Clientes: O usuário deve poder registrar novos clientes, editar um cliente já adicionado e remover um cliente já adicionado.
 
-7.4. Relatórios: 
+      7.4. Relatórios: O usuário deve poder ver relatórios de cada uma das funcionalidades anteriores (vendas, inventário e clientes), selecionar o período em que deseja ver essas informações (ex: último mês), poder classificar os resultados por categorias de produto, visualizar gráficos representando os dados anteriores.
 
 8. O web app deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
 
