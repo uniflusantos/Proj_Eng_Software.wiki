@@ -211,10 +211,15 @@ Critérios de aceite:
 - Sistema deve enviar invoice ao cliente após a compra ser realizada com sucesso
 
 Cenário: Comprar a licença
+
 Dado que o usuário esteja logado
+
 Quando clicar na opção "Comprar"
+
 E entrar com sua forma de pagamento e dados de pagamento
+
 E o sistema validar essas informações
+
 Então o cliente deve receber a licença do web app e um invoice de pagamento
 
 
@@ -226,9 +231,13 @@ Critérios de avaliação
 - Usuário deve possuir uma licença válida do web app
 
 Cenário: Cancelamento de licença
+
 Dado que o usuário possua uma licença válida do web app
+
 Quando ele solicitar o cancelamento no site
+
 E confirmar o email enviado pelo sistema
+
 Então a licença deve ser cancelada
 
 Hist 04: Como usuário, quero poder realizar a avaliação do software assim que possível para que minha avaliação fique visível no sistema
@@ -237,9 +246,13 @@ Critérios de avaliação:
 - Usuário deve possuir uma licença válida por pelo menos 30 dias
 
 Cenário: Avaliação do software
+
 Dado que o usuário possua uma licença válida do softwre por pelo menos 30 dias
+
 E receber o email com o formulário solicitando a avaliação
+
 Quando enviar o formulário preenchido com sua avaliação
+
 Então a avaliação deve ser publicada automaticamente no site do Cordes
 
 Hist 05: Como usuário, quero receber invoices da empresa sempre que for realizada uma cobrança
@@ -249,9 +262,13 @@ Critérios de avaliação:
 - Pagamento deverá ser validado
 
 Cenário: Envio de invoices
+
 Dado que o usuário seja cliente da empresa
+
 Quando for realizada uma cobrança
+
 E essa cobrança for validada
+
 Então o usuário deve receber um invoice com as informações da cobrança
 
 Hist 06: Como usuário, quero poder armazenar os dados que possuo no sistema de nuvem do Cordes
@@ -261,9 +278,13 @@ Critérios de avaliação:
 - Usuário deve possuir uma licença válida do web app
 
 Cenário: Armazenamento de informações
+
 Dado que o usuário esteja logado
+
 E possua uma licença válida do web app
+
 Quando entrar com as informações que deseja armazenar em nuvem
+
 Então essas informações devem ser salvas no sistema de nuvem do Cordes e estarem disponíveis para uso por parte do usuário
 
 Hist 07: Como usuário, quero poder realizar o gerenciamento (CRUD) das informações e dados que possuo armazenados na nuvem.
@@ -274,10 +295,15 @@ Critérios de avaliação:
 - Usuário deve possuir informações armazenadas na nuvem
 
 Cenário: Gerenciamento das informações
+
 Dado que o usuário esteja logado,
+
 Possua uma licença válida do web app
+
 E possua informações armazenadads na nuvem
+
 Quando acessar as opções de gerenciamento de informações
+
 Então deve ser possível utilizar de todas as opções de gerenciamento que o Cordes dispõe
 
 
