@@ -197,14 +197,14 @@ atualizações mais fáceis e estáveis.
 
 # Histórias de Usuário
 
-## História 01: 
+## História 01
 
 Como cliente, quero poder me cadastrar a partir de um login e senha e subsequentemente poder logar na minha conta cadastrada para assim realizar a compra das licença do web app
 
 Critérios de aceite:
 - Email válido 
 
-## História 02: 
+## História 02
 
 Como cliente, quero poder realizar a aquisição da licença por uma forma de pagamento para poder utilizar o web app
 
@@ -226,7 +226,7 @@ E o sistema validar essas informações
 
 Então o cliente deve receber a licença do web app e um invoice de pagamento
 
-## História 03: 
+## História 03 
 
 Como usuário, quero poder cancelar minha licença do web app a qualquer momento
 
@@ -244,7 +244,7 @@ E confirmar o email enviado pelo sistema
 
 Então a licença deve ser cancelada
 
-## História 04: 
+## História 04
 
 Como usuário, quero poder realizar a avaliação do software assim que possível para que minha avaliação fique visível no sistema
 
@@ -261,7 +261,7 @@ Quando enviar o formulário preenchido com sua avaliação
 
 Então a avaliação deve ser publicada automaticamente no site do Cordes
 
-## História 05: 
+## História 05
 
 Como usuário, quero receber invoices da empresa sempre que for realizada uma cobrança
 
@@ -279,7 +279,7 @@ E essa cobrança for validada
 
 Então o usuário deve receber um invoice com as informações da cobrança
 
-## História 06: 
+## História 06
 
 Como usuário, quero poder armazenar os dados que possuo no sistema de nuvem do Cordes
 
@@ -297,7 +297,7 @@ Quando entrar com as informações que deseja armazenar em nuvem
 
 Então essas informações devem ser salvas no sistema de nuvem do Cordes e estarem disponíveis para uso por parte do usuário
 
-## História 07: 
+## História 07
 
 Como usuário, quero poder realizar o gerenciamento (CRUD) das informações e dados que possuo armazenados na nuvem.
 
