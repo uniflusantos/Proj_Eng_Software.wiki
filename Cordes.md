@@ -139,7 +139,7 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
       7.4. Relatórios: O usuário deve poder ver relatórios de cada uma das funcionalidades anteriores (vendas, inventário e clientes), selecionar o período em que deseja ver essas informações (ex: último mês), poder classificar os resultados por categorias de produto, visualizar gráficos representando os dados anteriores. No caso de vendas, o usuário poderá visualizar gráficos comparando vendas por período com o total de vendas e vendas por categoria. No caso de inventário, o usuário poderá visualizar gráficos comparando o estoque por categoria com a quantidade em estoque e produtos com baixo estoque comparado com a quantidade de unidades restantes. No caso de clientes, o usuário poderá visualizar gráficos comparando clientes por volume de compras com o total de compras e o número de novos clientes por período comparado com o número total de novos clientes.
 
-8. O web app deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
+8. O web app deve permitir que o usuário visualize gráficos e dashboards gerados a partir dos dados que possui armazenados.
 
 9. O web app deve permitir que o usuário realize pesquisas nos registros armazenados, facilitando a identificação específica de vendas, produtos e clientes.
 
@@ -347,14 +347,14 @@ Então deve ser possível realizar o gerenciamento de suas informações a parti
 
 ## História 09
 
-Como usuário, quero poder gerar gráficos e dashboards a partir dos dados que possuo armazenados
+Como usuário, quero poder visualizar gráficos e dashboards gerados a partir dos dados que possuo armazenados
 
 Critérios de aceite:
 - Usuário deve estar logado
 - Usuário deve possuir uma licença válida do web app
 - Usuário deve possuir dados armazenados na nuvem
 
-Cenário: Gerar gráficos e dashboards a partir dos dados armazenados
+Cenário: Visualizar gráficos e dashboards gerados a partir dos dados armazenados
 
 Dado que o usuário esteja logado,
 
