@@ -1,22 +1,6 @@
 
 ![Untitled-Photoroom](https://github.com/user-attachments/assets/3fd07fea-838e-4029-b0f5-39ebe1cc88f3)
 
-[1.O que é o Cordes?](#o-que-é-o-Cordes)
-
-[2. Funcionalidades](#Funcionalidades)
-
-[3. Como se cadastrar no sistema do Cordes?](#como-se-cadastrar-no-sistema-do-Cordes)
-
-[4. Sistema de vendas do Cordes](#sistema-de-vendas-do-Cordes)
-
-[5. Sistema de suporte do Cordes](#sistema-de-suporte-do-Cordes)
-
-[6. Avaliação do Software](#avaliação-do-software)
-
-[7. Faturamento](#faturamento)
-
-[8. Cancelamento de licença](#cancelamento-de-licença)
-
 # O que é o Cordes?
 
 O Cordes é um software que busca oferecer uma plataforma para que pequenos negócios, principalmente comércios, transformem seu negócio digitalmente, fornecendo funcionalidades que abrangem desde a gestão de clientes, até visualizações de dados
