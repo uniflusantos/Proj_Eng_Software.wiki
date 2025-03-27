@@ -133,30 +133,27 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 >Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
-1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente
-logar em sua conta cadastrada.
+1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente logar em sua conta cadastrada.
 
-2. O sistema deve apresentar ao usuário todas as funcionalidades do software.
+2. O sistema deve permitir que o usuário realize a aquisição da licença do software aceitando diversas formas de pagamento
 
-3. O sistema deve permitir que o usuário realize a aquisição da licença do software aceitando diversas formas de pagamento
+3. O sistema deve permitir que o usuário realize o cancelamento  da licença do software a qualquer momento.
 
-4. O sistema deve permitir que o usuário realize o cancelamento  da licença do software a qualquer momento.
+4. O sistema deve permitir que o usuário realize a avaliação do software a partir de 30 dias após a aquisição da licença.
 
-5. O sistema deve permitir que o usuário realize a avaliação do software a partir de 30 dias após a aquisição da licença.
+5. O sistema deve enviar invoices ao usuário sempre que for realizada uma cobrança.
 
-6. O sistema deve enviar invoices ao usuário sempre que for realizada uma cobrança.
-
-7. O web app deve permitir que o usuário entre com os dados e informações que deseja
+6. O web app deve permitir que o usuário entre com os dados e informações que deseja
 armazenar em nuvem.
 
-8. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
+7. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
 
-9. O web app deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
+8. O web app deve permitir que o usuário gere visualizações (gráficos ou dashboards) a partir dos dados armazenados.
 
-10. O web app deve permitir que o usuário realize pesquisas nos registros armazenados,
+9. O web app deve permitir que o usuário realize pesquisas nos registros armazenados,
 facilitando a identificação específica de vendas, produtos e clientes.
 
-11. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário.
+10. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário.
 
 # Requisitos Não Funcionais
 
