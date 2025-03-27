@@ -96,7 +96,7 @@ O diagrama abaixo representa o processo:
 
 # Modelo de processo de software
 
-Como modeo de processo de software, escolhemos implementar no Cordes o Kanban
+Foi escolhido o Kanban devido à sinergia com o framework escolhido (Next) por conta da modularidade das funcionalidades, maior simplicidade em relação aos outros modelos de processo e ajuda equipes a trabalhar em ritmo sustentável, além de possibilitar entregar valor com alta frequência, fomentando uma cultura de melhorias contínuas.
 
 # Stakeholders
 
