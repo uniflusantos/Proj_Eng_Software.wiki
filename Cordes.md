@@ -129,9 +129,9 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 # Requisitos Funcionais
 
-Sistema - Site do Cordes e lado administrativo
+>Sistema - Site do Cordes e lado administrativo
 
-Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+>Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
 1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente
 logar em sua conta cadastrada.
@@ -160,9 +160,9 @@ facilitando a identificação específica de vendas, produtos e clientes.
 
 # Requisitos Não Funcionais
 
-Sistema - Site do Cordes e lado administrativo
+>Sistema - Site do Cordes e lado administrativo
 
-Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+>Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
 
 1. As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
 
