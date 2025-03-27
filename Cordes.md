@@ -318,6 +318,24 @@ Quando acessar as opções de gerenciamento de informações
 
 Então deve ser possível utilizar de todas as opções de gerenciamento que o Cordes dispõe
 
+## História 08
+
+Como cliente, recebo a cada 30 dias a cobrança da renovação da licença do web app
+
+Critérios de avaliação:
+-Cliente deve possuir uma licença válida do web app
+-Cliente não deve ter solicitado o cancelamento de sua licença nos últimos 30 dias
+-Informações de pagamento devem ser válidas
+
+Dado que o usuário possua uma licença válida do webapp,
+
+Não tenha solicitado o cancelamento da sua licença nos últimos 30 dias
+
+E suas informações de pagamento sejam válidas
+
+Quando chegar o trigésimo dia após a última renovação
+
+Então a cobrança da renovação deve ser feita, o cliente informado e a licença renovada
 
 
 
