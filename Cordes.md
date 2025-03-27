@@ -1,5 +1,5 @@
 
-![Cordes-removebg-preview](https://github.com/user-attachments/assets/fc0a3baa-1c71-439e-9d03-6ef5aed97dff)
+![Untitled-Photoroom](https://github.com/user-attachments/assets/3fd07fea-838e-4029-b0f5-39ebe1cc88f3)
 
 [1.O que é o Cordes?](#o-que-é-o-Cordes)
 
