@@ -197,12 +197,16 @@ atualizações mais fáceis e estáveis.
 
 # Histórias de Usuário
 
-Hist 01: Como cliente, quero poder me cadastrar a partir de um login e senha e subsequentemente poder logar na minha conta cadastrada para assim realizar a compra das licença do web app
+##Hist 01: 
+
+Como cliente, quero poder me cadastrar a partir de um login e senha e subsequentemente poder logar na minha conta cadastrada para assim realizar a compra das licença do web app
 
 Critérios de aceite:
 - Email válido 
 
-Hist 02: Como cliente, quero poder realizar a aquisição da licença por uma forma de pagamento para poder utilizar o web app
+##Hist 02: 
+
+Como cliente, quero poder realizar a aquisição da licença por uma forma de pagamento para poder utilizar o web app
 
 Critérios de aceite:
 - Cliente deve estar logado
@@ -224,7 +228,9 @@ Então o cliente deve receber a licença do web app e um invoice de pagamento
 
 
 
-Hist 03: Como usuário, quero poder cancelar minha licença do web app a qualquer momento
+##Hist 03: 
+
+Como usuário, quero poder cancelar minha licença do web app a qualquer momento
 
 Critérios de avaliação
 - Usuário deve estar logado
@@ -240,7 +246,9 @@ E confirmar o email enviado pelo sistema
 
 Então a licença deve ser cancelada
 
-Hist 04: Como usuário, quero poder realizar a avaliação do software assim que possível para que minha avaliação fique visível no sistema
+## Hist 04: 
+
+Como usuário, quero poder realizar a avaliação do software assim que possível para que minha avaliação fique visível no sistema
 
 Critérios de avaliação:
 - Usuário deve possuir uma licença válida por pelo menos 30 dias
@@ -255,7 +263,9 @@ Quando enviar o formulário preenchido com sua avaliação
 
 Então a avaliação deve ser publicada automaticamente no site do Cordes
 
-Hist 05: Como usuário, quero receber invoices da empresa sempre que for realizada uma cobrança
+##Hist 05: 
+
+Como usuário, quero receber invoices da empresa sempre que for realizada uma cobrança
 
 Critérios de avaliação:
 - Usuário deve ser cliente da empresa
@@ -271,7 +281,9 @@ E essa cobrança for validada
 
 Então o usuário deve receber um invoice com as informações da cobrança
 
-Hist 06: Como usuário, quero poder armazenar os dados que possuo no sistema de nuvem do Cordes
+##Hist 06: 
+
+Como usuário, quero poder armazenar os dados que possuo no sistema de nuvem do Cordes
 
 Critérios de avaliação:
 - Usuário deve estar logado
@@ -287,7 +299,9 @@ Quando entrar com as informações que deseja armazenar em nuvem
 
 Então essas informações devem ser salvas no sistema de nuvem do Cordes e estarem disponíveis para uso por parte do usuário
 
-Hist 07: Como usuário, quero poder realizar o gerenciamento (CRUD) das informações e dados que possuo armazenados na nuvem.
+##Hist 07: 
+
+Como usuário, quero poder realizar o gerenciamento (CRUD) das informações e dados que possuo armazenados na nuvem.
 
 Critérios de avaliação:
 - Usuário deve estar logado
