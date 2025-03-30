@@ -125,27 +125,25 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 4. O sistema deve permitir que o usuário realize a avaliação do software a partir de 30 dias após a aquisição da licença.
 
-5. O sistema deve enviar invoices ao usuário sempre que for realizada uma cobrança.
+5. O web app deve permitir que o usuário entre com os dados e informações que deseja armazenar em nuvem.
 
-6. O web app deve permitir que o usuário entre com os dados e informações que deseja armazenar em nuvem.
+6. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
 
-7. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
+      6.1. Inventário: O usuário deve poder registrar produtos, pesquisar por produtos adicionados, editar produtos adicionados e deletar produtos adicionados.
 
-      7.1. Inventário: O usuário deve poder registrar produtos, pesquisar por produtos adicionados, editar produtos adicionados e deletar produtos adicionados.
+      6.2. Vendas: O usuário deve poder registrar uma nova venda, editar uma venda já adicionada, remover uma venda já adicionada, ver a renda total de suas vendas e ver detalhes de cada venda.
 
-      7.2. Vendas: O usuário deve poder registrar uma nova venda, editar uma venda já adicionada, remover uma venda já adicionada, ver a renda total de suas vendas e ver detalhes de cada venda.
+      6.3. Clientes: O usuário deve poder registrar novos clientes, editar um cliente já adicionado e remover um cliente já adicionado.
 
-      7.3. Clientes: O usuário deve poder registrar novos clientes, editar um cliente já adicionado e remover um cliente já adicionado.
+      6.4. Relatórios: O usuário deve poder ver relatórios de cada uma das funcionalidades anteriores (vendas, inventário e clientes), selecionar o período em que deseja ver essas informações (ex: último mês), poder classificar os resultados por categorias de produto, visualizar gráficos representando os dados anteriores. No caso de vendas, o usuário poderá visualizar gráficos comparando vendas por período com o total de vendas e vendas por categoria. No caso de inventário, o usuário poderá visualizar gráficos comparando o estoque por categoria com a quantidade em estoque e produtos com baixo estoque comparado com a quantidade de unidades restantes. No caso de clientes, o usuário poderá visualizar gráficos comparando clientes por volume de compras com o total de compras e o número de novos clientes por período comparado com o número total de novos clientes.
 
-      7.4. Relatórios: O usuário deve poder ver relatórios de cada uma das funcionalidades anteriores (vendas, inventário e clientes), selecionar o período em que deseja ver essas informações (ex: último mês), poder classificar os resultados por categorias de produto, visualizar gráficos representando os dados anteriores. No caso de vendas, o usuário poderá visualizar gráficos comparando vendas por período com o total de vendas e vendas por categoria. No caso de inventário, o usuário poderá visualizar gráficos comparando o estoque por categoria com a quantidade em estoque e produtos com baixo estoque comparado com a quantidade de unidades restantes. No caso de clientes, o usuário poderá visualizar gráficos comparando clientes por volume de compras com o total de compras e o número de novos clientes por período comparado com o número total de novos clientes.
+7. O web app deve permitir que o usuário visualize gráficos e dashboards gerados a partir dos dados que possui armazenados.
 
-8. O web app deve permitir que o usuário visualize gráficos e dashboards gerados a partir dos dados que possui armazenados.
+8. O web app deve permitir que o usuário realize pesquisas nos registros armazenados, facilitando a identificação específica de vendas, produtos e clientes.
 
-9. O web app deve permitir que o usuário realize pesquisas nos registros armazenados, facilitando a identificação específica de vendas, produtos e clientes.
+9. O sistema deve permitir que o usuário exporte relatórios com gráficos de vendas, clientes ou inventário para documentos formato pdf ou excel.
 
-10. O sistema deve permitir que o usuário exporte relatórios com gráficos de vendas, clientes ou inventário para documentos formato pdf ou excel.
-
-11. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário.
+10. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário e enviar um invoice ao cliente contendo as informações da cobrança.
 
 # Requisitos Não Funcionais
 
@@ -181,9 +179,7 @@ atualizações mais fáceis e estáveis.
 
 4. O usuário só deve conseguir realizar a avaliação do software a partir de 30 dias da aquisição de sua licença.
 
-5. O usuário só deve conseguir realizar o gerenciamento das informações se possuir dados armazenados na nuvem.
-
-6. O sistema só deve realizar a cobrança da renovação da licença do usuário após 30 dias
+5. O sistema só deve realizar a cobrança da renovação da licença do usuário após 30 dias e deve enviar ao usuário um invoice com as informações da cobrança.
 
 # Protótipo das Interfaces
 
@@ -269,24 +265,6 @@ Então a avaliação deve ser publicada automaticamente no site do Cordes
 
 ## História 05
 
-Como usuário, quero receber invoices da empresa sempre que for realizada uma cobrança
-
-Critérios de avaliação:
-- Usuário deve ser cliente da empresa
-- Pagamento deverá ser validado
-
-Cenário: Envio de invoices
-
-Dado que o usuário seja cliente da empresa
-
-Quando for realizada uma cobrança
-
-E essa cobrança for validada
-
-Então o usuário deve receber um invoice com as informações da cobrança
-
-## História 06
-
 Como usuário, quero poder armazenar os dados que possuo no sistema de nuvem do Cordes
 
 Critérios de avaliação:
@@ -303,28 +281,7 @@ Quando entrar com as informações que deseja armazenar em nuvem
 
 Então essas informações devem ser salvas no sistema de nuvem do Cordes e estarem disponíveis para uso por parte do usuário
 
-## História 07
-
-Como usuário, quero poder realizar o gerenciamento (CRUD) das informações e dados que possuo armazenados na nuvem.
-
-Critérios de avaliação:
-- Usuário deve estar logado
-- Usuário deve possuir uma licença válida do web app
-- Usuário deve possuir dados armazenados na nuvem
-
-Cenário: Gerenciamento das informações
-
-Dado que o usuário esteja logado,
-
-Possua uma licença válida do web app
-
-E possua dados armazenados na nuvem
-
-Quando acessar as opções de gerenciamento de informações
-
-Então deve ser possível utilizar de todas as opções de gerenciamento que o Cordes dispõe
-
-## História 08
+## História 06
 
 Como usuário, quero poder realizar o gerenciamento das informações que possuo armazenadas em nuvem a partir das diversas funcionalidades disponibilizadas pelo web app
 
@@ -345,7 +302,7 @@ Quando clicar em alguma das funcionalidades disponibilizadas pelo web app
 
 Então deve ser possível realizar o gerenciamento de suas informações a partir da tal funcionalidade
 
-## História 09
+## História 07
 
 Como usuário, quero poder visualizar gráficos e dashboards gerados a partir dos dados que possuo armazenados
 
@@ -366,7 +323,7 @@ Quando clicar na opção "Relatórios"
 
 Então deve ser possível visualizar gŕaficos gerados a partir das informações armazenadas
 
-## História 10
+## História 08
 
 Como usuário, quero poder realizar pesquisas nos registros dos dados armazenados na nuvem
 
@@ -387,7 +344,7 @@ Quando ele clicar na opção de "pesquisa"
 
 Então deverá poder pesquisar por dados específicos a partir das informações que possui armazenadas
 
-## História 11
+## História 09
 
 Como usuário quero poder exportar os relatórios com gráficos para documentos formato pdf ou excel.
 
@@ -408,9 +365,9 @@ Quando clicar nas opções "pdf" ou "excel"
 
 Então deverá ser gerado um arquivo no formato escolhido contendo os relatórios desejados
 
-## História 12
+## História 10
 
-Como cliente, recebo a cada 30 dias a cobrança da renovação da licença do web app
+Como cliente, recebo a cada 30 dias a cobrança da renovação da licença do web app junto a um invoice com as informações da cobrança
 
 Critérios de avaliação:
 - Cliente deve possuir uma licença válida do web app
@@ -425,7 +382,7 @@ E suas informações de pagamento sejam válidas
 
 Quando chegar o trigésimo dia após a última renovação
 
-Então a cobrança da renovação deve ser feita, o cliente informado e a licença renovada
+Então a cobrança da renovação deve ser feita, o cliente receber o invoice e a licença renovada
 
 
 
