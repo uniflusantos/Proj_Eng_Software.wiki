@@ -119,7 +119,7 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente logar em sua conta cadastrada.
 
-2. O sistema deve permitir que o usuário realize a aquisição da licença do software aceitando diversas formas de pagamento
+2. O sistema deve permitir que o usuário realize a aquisição da licença do software aceitando o cartão de crédito como forma de pagamento.
 
 3. O sistema deve permitir que o usuário realize o cancelamento  da licença do software a qualquer momento.
 
@@ -212,7 +212,7 @@ E poderá ser acessada entrando nos campos de login com as mesmas informações 
 
 ## História 02
 
-Como cliente, quero poder realizar a aquisição da licença a partir de uma forma de pagamento para poder utilizar o web app
+Como cliente, quero poder realizar a aquisição da licença do software para poder utilizar o web app
 
 Critérios de aceite:
 - Cliente deve estar logado
