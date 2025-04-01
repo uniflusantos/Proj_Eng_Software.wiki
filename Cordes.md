@@ -3,13 +3,9 @@
 
 # O que é o Cordes?
 
-O Cordes é um software que busca oferecer uma plataforma para que pequenos negócios, principalmente comércios, transformem seu negócio digitalmente, fornecendo funcionalidades que abrangem desde a gestão de clientes, até visualizações de dados
+O Cordes é um software que busca oferecer uma plataforma para que pequenos comércios, transformem seu negócio digitalmente, fornecendo funcionalidades como um inventário digital, gestão de clientes, gestão financeira, e visualização de dados.
 
-Curiosidade: O nome Cordes é inspirado na antiga cidade francesa Cordes-sur-ciel, historicamente reconhecida por inovações na prática do comércio.
-
-# Paradigma de funcionamento
-
-Dados devem ser armazenados localmente, funcionalidades devem rodar localmente, contato mínimo com servidores externos.
+Curiosidade: O nome Cordes é inspirado na antiga comuna francesa Cordes-sur-ciel, um polo do comércio medieval. O sucesso comercial da comuna resultou de inovações estratégicas: a criação de um centro de produção medieval seguro e especializado e, posteriormente, a reinvenção do seu modelo operacional em torno do turismo cultural.
 
 # Funcionalidades
 
@@ -19,80 +15,73 @@ Dados devem ser armazenados localmente, funcionalidades devem rodar localmente, 
 
 ## 2. Gerenciamento de clientes
 
-- Utiliza o sistema de armazenamento em nuvem para armazenar dados de clientes (ex: informações de contato, histórico de compras, preferências, etc.).  
+- Utiliza o sistema de armazenamento em nuvem para armazenar informações dos clientes.  
 
 ## 3. Gerenciamento de inventário
 
-- Utiliza o sistema de armazenamento em nuvem para armazenar informações de inventário (quantidades e entradas/saídas).  
+- Utiliza o sistema de armazenamento em nuvem para armazenar informações de inventário.  
 
 ## 4. Gerenciamento de Vendas
 
 - Utiliza o sistema de armazenamento em nuvem para armazenar informações das vendas realizadas.  
 
-## 5. Sistema de análises (analytics)
+## 5. Relatórios
 
-- **Visualização de dados:** módulo do programa dedicado para que o usuário possa gerar visualizações (gráficos/dashboards) a partir dos dados na base de dados local.
+- O web app oferece a funcionalidade gerar visualizações (gráficos/dashboards) a partir dos dados.
 
-# Como se cadastrar no sistema do Cordes
+# Como se cadastrar
 
-O primeiro passo para adquirir o Cordes é criar uma conta no sistema da Cordes. Basta o cliente acessar a página inicial do site da Cordes e clicar no botão "Criar Conta". Será solicitado ao cliente seu email e a criação de uma senha. Após a entrada dessas informações por parte do cliente, o sistema irá avaliá-las e, caso as informações sejam válidas, enviará um email de confirmação ao cliente. Após a confirmação no email pelo cliente, sua conta estará registrada no sistema. Caso as informações fornecidas pelo cliente não sejam válidas, o sistema irá solicitá-las novamente.
+O primeiro passo para adquirir o Cordes é criar uma conta no sistema da Cordes. Basta o cliente acessar a página inicial do site da Cordes e clicar no botão "Cadastro". Será solicitado ao cliente seu nome, email e a criação de uma senha. Após a entrada dessas informações por parte do cliente, o sistema realiza uma validação e, caso as informações sejam válidas, enviará um email de confirmação ao cliente. Após a confirmação do email, sua conta estará registrada no sistema. Se as informações fornecidas no cadastro não forem válidas, o sistema irá solicitar que o usuário insira os dados novamente.
 
-O diagrama abaixo representa o processo:
 ![Cadastro_Diagrama](https://github.com/user-attachments/assets/edacbd82-8884-4583-91bb-6c20f1aec2d5)
 
 # Sistema de vendas do Cordes
 
-Para realizar a aquisição da licença do web app, basta o cliente entrar com as informações de pagamento e, caso essas sejam válidas, ocorrerá a disponibilização da licença e o usuário estará livre para começar a utilizar o web app.
-Caso as informações de pagamento fornecidas pelo cliente não sejam válidas, elas serão pedidas novamente.
+Para realizar a assinatura do web app, o usuário deve clicar em "Assinar agora", e preencher o formulário com as informações de pagamento, e caso essas sejam válidas, será realizada uma cobrança, e o usuário estará livre para começar a utilizar o web app. Se as informações de pagamento fornecidas pelo cliente não sejam válidas, o sistema irá solicitar que o usuário insira os dados novamente.
 
-O diagrama abaixo representa todos os processos:
 ![Vendas_Diagrama](https://github.com/user-attachments/assets/b4006ea8-ebcd-414a-82a5-b0aada7abca4)
 
 # Sistema de suporte do Cordes
 
-Caso o cliente encontre qualquer problema durante o uso do software ou deseje solucionar qualquer dúvida, a equipe da Cordes estará disponível para contato a partir do site oficial da Cordes. Após solicitar o suporte, o cliente preencherá um formulário indicando qual o seu problema ou dúvida e de que tipo de ajuda precisa. A equipe da Cordes irá avaliar o formulário e entrar em contato com o cliente para a resolução do problema, contato que será mantido até que o cliente dê seu problema como resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
+Caso o cliente encontre qualquer problema durante o uso do software, ou deseje solucionar uma dúvida, o usuário deve clicar no botão "Suporte", e preencher o formulário de contato. Após o contato, equipe Cordes realiza uma avaliação do formulário e entra em contato com o cliente para a resolução do problema. O contato será mantido até que o problema/dúvida seja resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
 
-O diagrama abaixo representa o processo:
 ![Suporte_Diagrama](https://github.com/user-attachments/assets/3dec618e-626d-4210-aba0-4de94247c847)
 
 # Avaliação do software
 
-Após 30 dias de uso, o cliente receberá um email com um formulário solicitando uma avaliação do software, permitindo ao cliente fornecer feedback à equipe do Cordes sobre as funcionalidades do software e incluir comentários personalizados, possibilitando assim que o software seja melhorado a partir do feedback dos clientes. Todas as avaliações são publicadas no site oficial da Cordes em uma área específica desinada às avaliações de usuários.
+Após 30 dias de uso, o cliente receberá um email com um link para o formulário de avaliação do cordes, permitindo ao cliente fornecer feedback à equipe do Cordes sobre as funcionalidades do software e incluir comentários personalizados.
 
-O diagrama abaixo representa o processo:
 ![Avaliação_Diagrama](https://github.com/user-attachments/assets/bab49f88-1405-478b-890e-4ea6810b88c2)
 
 # Faturamento
 
-O Cordes tem seu faturamento inteiro baseado na venda das licenças e do serviço de implementação. Após o cliente realizar a compra de sua licença, o pagamento é processado pelo sistema, e, caso seja aprovado, o valor é somado no faturamento.
+O Cordes tem seu faturamento inteiro baseado na assinatura das licenças. Após o cliente realizar a compra de sua licença, o pagamento é processado pelo sistema, e, caso seja aprovado, o valor é somado no faturamento.
 
-O diagrama abaixo representa o processo:
 ![Faturamento_Diagrama](https://github.com/user-attachments/assets/0e7e7c45-1e39-44a2-a677-b3a3b53f24b7)
 
 # Cancelamento de licença
 
-Para o cliente cancelar a licença no Cordes, basta solicitar o cancelamento por meio do site oficial, estando logado em sua conta. O sistema irá validar se a conta em questão possui licença. Caso seja validado, será enviado um email de confirmação para o cliente, perguntando se deseja realmente cancelar sua licença, e, em caso de confirmação, a licença será imediatamente cancelada.
+Para realizar o cancelamento da assinatura, o cliente deve clicar em "Cancelamento" e preencher o formulário apresentado. O sistema irá validar se a conta em questão possui uma assinatura ativa, caso haja uma assinatura válida será enviado um email de confirmação para o endereço de email inserido no formulário. Em caso de confirmação, a licença será imediatamente cancelada.
 
-O diagrama abaixo representa o processo:
 ![Cancelamento_Diagrama](https://github.com/user-attachments/assets/ac68d02e-b6b0-4911-ace1-e0bd4ddbc90f)
 
 # Parte 2
 
 # Modelo de processo de software
 
-Foi escolhido o Kanban devido à sinergia com o framework escolhido (Next) por conta da modularidade das funcionalidades, maior simplicidade em relação aos outros modelos de processo e ajuda equipes a trabalhar em ritmo sustentável, além de possibilitar entregar valor com alta frequência, fomentando uma cultura de melhorias contínuas.
+Foi escolhido o Kanban devido à sinergia com o framework escolhido (Next.js), por conta da modularidade das funcionalidades, maior simplicidade em relação aos outros modelos de processo e o fato de que o Kanban ajuda equipes a trabalharem em um ritmo sustentável, além de possibilitar entregar valor com alta frequência, fomentando uma cultura de melhorias contínuas.
 
 # Stakeholders
 
 Do lado do cliente:
 
 -Donos de comércios: São os clientes de fato do Cordes, os compradores dos
-serviços/licenças.
+serviços/licenças, e maiores beneficiados do serviço disponibilizado.
 
 -Funcionários dos comércios: Serão os operadores do software, que vão interagir com o
 serviço no dia a dia (ex: operadores de caixa, gerentes, vendedores).
 
--Clientes dos comércios: Serão ultimamente beneficiados pelo Cordes, uma vez que a
+-Clientes dos comércios: Serão indiretamente beneficiados pelo Cordes, uma vez que a
 mudanca nas operações do comércio podem melhorar tanto os preços como a qualidade do
 serviço.
 
@@ -100,30 +89,25 @@ serviço.
 
 Do lado do Cordes:
 
--Equipe de Implementação Suporte e Desenvolvimento: Responsáveis pela melhoria
-contínua do produto, além de realizar as entregas do serviço de implementação e solucionar os
-casos de suporte.
+-Equipe de Suporte e Desenvolvimento: Responsáveis pela melhoria contínua do produto, e solucionar os casos de suporte.
 
--Equipe de Vendas e Marketing: Responsáveis por identificar novas opotunidades,
-apresentar o software para os possíveis novos clientes, além de coletar e analisar o feedback.
+-Equipe de Vendas e Marketing: Responsáveis por identificar novas opotunidades, apresentar o software para os possíveis novos clientes, além de coletar e analisar o feedback.
 
 # Coleta de requisitos
 
-Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. Como a performance do Cordes depende diretamente da experiência do usuário, da praticidade que o usuário terá para operá-lo e da efetividade de seus processos, decidimos que a criação de um protótipo para receber feedback dos usuários e moldar a plataforma com base no mesmo seria o ideal. Paralelamente, o brainstorming nos permite explorar diversas ideias para a melhora dos processos do Cordes, assim como a criação de novas funcionalidades.
+Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. O desenvolvimento para a web requer produtos que sejam entregues o mais rápido possível, e que estejam em constante atualização, e o uso da prototipagem facilita a entrega um produto de forma rápida, além de permitir moldar o produto de acordo com o feedback dos usuários conforme o uso do software. Além disso, o brainstorming nos permite não depender inteiramente do feedback dos usuários para implementar novas funcionalidades e melhorar o funcionamento geral do produto.
 
 # Requisitos Funcionais
 
->Sistema - Site do Cordes e lado administrativo
+> **Obs:** "Sistema" refere-se às APIs e integrações (backend) do site, e "web app" refere-se ao front-end do app e suas funcionalidades.
 
->Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
+1. O sistema deve permitir que o usuário cadastrar-se com e subsequentemente realizar login em sua conta cadastrada.
 
-1. O sistema deve permitir ao usuário cadastrar-se com login e senha e subsequentemente logar em sua conta cadastrada.
-
-2. O sistema deve permitir que o usuário realize a aquisição da licença do software aceitando o cartão de crédito como forma de pagamento.
+2. O sistema deve permitir que o usuário realize a assinatura da licença, aceitando cartão de crédito como forma de pagamento.
 
 3. O sistema deve permitir que o usuário realize o cancelamento  da licença do software a qualquer momento.
 
-4. O sistema deve permitir que o usuário realize a avaliação do software a partir de 30 dias após a aquisição da licença.
+4. O sistema deve permitir que o usuário realize a avaliação do software.
 
 5. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
 
@@ -131,41 +115,34 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
       5.2. Vendas: O usuário deve poder registrar uma nova venda, editar uma venda já adicionada, remover uma venda já adicionada, ver a renda total de suas vendas e ver detalhes de cada venda.
 
-      5.3. Clientes: O usuário deve poder registrar novos clientes, editar um cliente já adicionado e remover um cliente já adicionado.
+      5.3. Clientes: O usuário deve poder buscar por clientes, registrar novos clientes, editar um cliente já adicionado e remover um cliente já adicionado.
 
-      5.4. Relatórios: O usuário deve poder ver relatórios de cada uma das funcionalidades anteriores (vendas, inventário e clientes), selecionar o período em que deseja ver essas informações (ex: último mês), poder classificar os resultados por categorias de produto, visualizar gráficos representando os dados anteriores. No caso de vendas, o usuário poderá visualizar gráficos comparando vendas por período com o total de vendas e vendas por categoria. No caso de inventário, o usuário poderá visualizar gráficos comparando o estoque por categoria com a quantidade em estoque e produtos com baixo estoque comparado com a quantidade de unidades restantes. No caso de clientes, o usuário poderá visualizar gráficos comparando clientes por volume de compras com o total de compras e o número de novos clientes por período comparado com o número total de novos clientes.
+      5.4. Relatórios: O usuário deve poder ver relatórios de cada uma das funcionalidades anteriores (vendas, inventário e clientes), selecionar o período em que deseja ver essas informações,classificar os resultados por categorias de produto, e visualizar os seguintes gráficos representando esses dados: 
+        - Relatório de vendas: Vendas por período (gráfico de linhas - no. de vendas x tempo) e Vendas por categoria (*pie chart* contendo a % de cada categoria de produtos em relação ao total de vendas). 
+        - Relatório de inventário: Estoque por categoria (gráfico de colunas - qtd. de itens x categoria) e Produtos com baixo estoque (gráfico de barras - nome dos produtos x unidades restantes). 
+        - Relatório de clientes: Clientes por volume de compras (gráfico de barras - nome dos clientes x total de compras em reais) e o número de novos clientes por período (gráfico de linhas - no. de clientes x tempo).
 
-6. O web app deve permitir que o usuário realize pesquisas nos registros armazenados, facilitando a identificação específica de vendas, produtos e clientes.
-
-7. O sistema deve permitir que o usuário exporte relatórios com gráficos de vendas, clientes ou inventário para documentos formato pdf ou excel.
+7. O sistema deve permitir que o usuário exporte os relatórios e análises para documentos formato pdf ou excel.
 
 8. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário e enviar um invoice ao cliente contendo as informações da cobrança.
 
 # Requisitos Não Funcionais
 
->Sistema - Site do Cordes e lado administrativo
+> **Obs:** "Sistema" refere-se às APIs e integrações (backend) do site, e "web app" refere-se ao front-end do app e suas funcionalidades.
 
->Web app - O "programa" Cordes em si, com as funcionalidades voltadas a digitalização do comércio e gerenciamento de dados
-
-1. As interfaces tanto do site quanto do web app do Cordes devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
+1. As interfaces devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
 
 2. As interfaces do site deverão ser responsivas, se adaptando a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...)
 
-3. Todas as informações fornecidas pelo usuário (tanto para o sistema quanto armazenadas em nuvem no software) serão protegidas com criptografia de ponta a ponta.
+3. Tanto o site, quanto o web app em si serão desenvolvidos utilizando o seguinte stack: Next.JS (typescript), Tailwind CSS, Shadcn, Vercel, Supabase.
 
-4. Tanto o site, quanto o web app em si serão desenvolvidos utilizando o seguinte stack: Next.JS (typescript), Tailwind CSS, Shadcn, Vercel, Supabase.
+4. O web app e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para manutenção e tratamento de erros) do tempo.
 
-5. O web app e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para
-manutenção e tratamento de erros) do tempo.
+5. A arquitetura do projeto deve estar preparada para um aumento no volume de operações sem comprometer a performance.
 
-6. A arquitetura do projeto deve estar preparada para um aumento no volume de operações sem comprometer a performance.
+6. O projeto deve utilizar padrões de documentação e de código para permitir manutenções e atualizações mais fáceis e estáveis.
 
-7. O projeto deve utilizar padrões de documentação e código para permitir manutenções e
-atualizações mais fáceis e estáveis.
-
-8. O app deve ser facilmente implantado em difrerentes ambientes de infraestrutura, além de poder ser operado independentemente da plataforma (Windows, Linux, MacOS etc.).
-
-9. O usuário deve poder entrar com todas as informações que deseja armazenar em nuvem.
+7. O app deve ser facilmente executável em difrerentes ambientes de infraestrutura e ser operado independentemente da plataforma (Windows, Linux, MacOS, iPadOS, Android etc.).
 
 # Regras de Negócio:
 
