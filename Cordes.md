@@ -205,6 +205,10 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 ![Cancelamento](https://github.com/user-attachments/assets/cf3cb66c-273f-4053-a530-cf350444d2f4)
 
+## Email de cancelamento prototipado
+
+![Email](https://github.com/user-attachments/assets/a06e2716-bf81-4282-bfea-ad8331ddffe3)
+
 # Histórias de Usuário
 
 ## História 01
