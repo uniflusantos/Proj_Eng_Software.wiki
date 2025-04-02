@@ -122,9 +122,9 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
         - Relatório de inventário: Estoque por categoria (gráfico de colunas - qtd. de itens x categoria) e Produtos com baixo estoque (gráfico de barras - nome dos produtos x unidades restantes). 
         - Relatório de clientes: Clientes por volume de compras (gráfico de barras - nome dos clientes x total de compras em reais) e o número de novos clientes por período (gráfico de linhas - no. de clientes x tempo).
 
-7. O sistema deve permitir que o usuário exporte os relatórios e análises para documentos formato pdf ou excel.
+6. O sistema deve permitir que o usuário exporte os relatórios e análises para documentos formato pdf ou excel.
 
-8. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário e enviar um invoice ao cliente contendo as informações da cobrança.
+7. O sistema deve a cada 30 dias realizar a cobrança da renovação da licença do usuário e enviar um invoice ao cliente contendo as informações da cobrança.
 
 # Requisitos Não Funcionais
 
@@ -143,6 +143,8 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 6. O projeto deve utilizar padrões de documentação e de código para permitir manutenções e atualizações mais fáceis e estáveis.
 
 7. O app deve ser facilmente executável em difrerentes ambientes de infraestrutura e ser operado independentemente da plataforma (Windows, Linux, MacOS, iPadOS, Android etc.).
+
+8. Todas as informações fornecidas pelo usuário tanto para o sistema quanto para a nuvem de armazenamento do web app do Cordes serão protegidas com criptografia de ponta a ponta.
 
 # Regras de Negócio:
 
