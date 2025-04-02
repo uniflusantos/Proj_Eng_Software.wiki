@@ -158,6 +158,53 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 # Protótipo das Interfaces
 
+## Página Inicial
+
+![Pagina_Inicial](https://github.com/user-attachments/assets/9a9a6ed4-b2c6-42e9-a40c-4fe40b8179a2)
+
+## Login
+
+![Login](https://github.com/user-attachments/assets/6dce7de7-a574-4bf1-883e-7ff6046f0fbf)
+
+
+## Cadastro
+
+![Cadastro](https://github.com/user-attachments/assets/507a0350-0e38-4e69-aed3-59b75a632e24)
+
+
+## Gerenciamento de Inventário
+
+![Gerenciamento_Inventario](https://github.com/user-attachments/assets/92e22765-2fc4-4763-8c4c-f982ec45e7bd)
+
+## Gerenciamento de Vendas
+
+![Gerenciamento_Vendas](https://github.com/user-attachments/assets/8f8ff212-586c-4380-8642-d79e6c97f282)
+
+## Gerenciamento de Clientes
+
+![Gerenciamento_Clientes](https://github.com/user-attachments/assets/288396a6-a427-4095-8684-d7a5b0b25946)
+
+## Relatórios
+
+![Relatorios](https://github.com/user-attachments/assets/d3e2007c-7d56-4064-9d03-4226ed3cb9a0)
+
+
+## Pagamento
+
+![Pagamento](https://github.com/user-attachments/assets/c1efd38a-d8ad-41d4-9327-53e25c2461b4)
+
+## Suporte
+
+![Suporte](https://github.com/user-attachments/assets/bcacccae-29c9-41d2-a2a5-33c2c0bdd234)
+
+## Avaliação
+
+![Avaliacao](https://github.com/user-attachments/assets/92738f82-f12e-41d5-b8b7-581c7b27b9c8)
+
+## Cancelamento
+
+![Cancelamento](https://github.com/user-attachments/assets/cf3cb66c-273f-4053-a530-cf350444d2f4)
+
 # Histórias de Usuário
 
 ## História 01
