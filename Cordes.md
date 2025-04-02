@@ -261,27 +261,6 @@ Então deve ser possível realizar o gerenciamento de suas informações a parti
 
 ## História 06
 
-Como usuário, quero poder realizar pesquisas nos registros dos dados armazenados na nuvem
-
-Critérios de aceite:
-- Usuário deve estar logado
-- Usuário deve possuir uma licença válida do web app
-- Usuário deve possuir dados armazenados na nuvem
-
-Cenário: Realizar pesquisas nos registros dos dados armazenados
-
-Dado que o usuário esteja logado,
-
-Possua uma licença válida do web app
-
-E possua dados armazenados na nuvem
-
-Quando ele clicar na opção de "pesquisa"
-
-Então deverá poder pesquisar por dados específicos a partir das informações que possui armazenadas
-
-## História 07
-
 Como usuário quero poder exportar os relatórios com gráficos para documentos formato pdf ou excel.
 
 Critérios de aceite:
@@ -301,7 +280,7 @@ Quando clicar nas opções "pdf" ou "excel"
 
 Então deverá ser gerado um arquivo no formato escolhido contendo os relatórios desejados
 
-## História 08
+## História 07
 
 Como cliente, recebo a cada 30 dias a cobrança da renovação da licença do web app junto a um invoice com as informações da cobrança
 
