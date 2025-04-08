@@ -87,12 +87,6 @@ serviço.
 
 -Analistas de dados: Utilizarão os dados coletados para obter insights para os comércios
 
-Do lado do Cordes:
-
--Equipe de Suporte e Desenvolvimento: Responsáveis pela melhoria contínua do produto, e solucionar os casos de suporte.
-
--Equipe de Vendas e Marketing: Responsáveis por identificar novas opotunidades, apresentar o software para os possíveis novos clientes, além de coletar e analisar o feedback.
-
 # Coleta de requisitos
 
 Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. O desenvolvimento para a web requer produtos que sejam entregues o mais rápido possível, e que estejam em constante atualização, e o uso da prototipagem facilita a entrega um produto de forma rápida, além de permitir moldar o produto de acordo com o feedback dos usuários conforme o uso do software. Além disso, o brainstorming nos permite não depender inteiramente do feedback dos usuários para implementar novas funcionalidades e melhorar o funcionamento geral do produto.
