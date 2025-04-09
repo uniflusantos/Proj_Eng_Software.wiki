@@ -99,9 +99,9 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 2. O sistema deve permitir que o usuário realize a assinatura da licença, aceitando cartão de crédito como forma de pagamento.
 
-3. O sistema deve permitir que o usuário realize o cancelamento  da licença do software a qualquer momento.
+3. O sistema deve permitir que o usuário realize o cancelamento  da licença do web app a qualquer momento.
 
-4. O sistema deve permitir que o usuário realize a avaliação do software.
+4. O sistema deve permitir que o usuário realize a avaliação do web app.
 
 5. O web app deve permitir que o usuário realize o gerenciamento (CRUD) das informações e dados que possui armazenados na nuvem.
 
