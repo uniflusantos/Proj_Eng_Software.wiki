@@ -148,7 +148,7 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 3. O usuário só deve conseguir realizar o cancelamento da licença caso possua uma licença ativa.
 
-4. O usuário só deve conseguir realizar a avaliação do software a partir de 30 dias da aquisição de sua licença.
+4. O usuário só deve conseguir realizar a avaliação do software caso possua uma licença válida do web app.
 
 5. O sistema só deve realizar a cobrança da renovação da licença do usuário após 30 dias e deve enviar ao usuário um invoice com as informações da cobrança.
 
