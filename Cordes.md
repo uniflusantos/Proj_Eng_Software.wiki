@@ -270,18 +270,16 @@ Então a licença deve ser cancelada
 
 ## História 04
 
-Como usuário, quero poder realizar a avaliação do software assim que possível para que minha avaliação fique visível no sistema
+Como usuário, quero poder realizar a avaliação do software para que minha avaliação fique visível no sistema
 
 Critérios de avaliação:
-- Usuário deve possuir uma licença válida por pelo menos 30 dias
+- Usuário deve possuir uma licença válida do web app
 
 Cenário: Avaliação do software
 
-Dado que o usuário possua uma licença válida do softwre por pelo menos 30 dias
+Dado que o usuário possua uma licença válida do web app,
 
-E receber o email com o formulário solicitando a avaliação
-
-Quando enviar o formulário preenchido com sua avaliação
+Quando enviar o formulário (disponibilizado no site) preenchido com sua avaliação
 
 Então a avaliação deve ser publicada automaticamente no site do Cordes
 
