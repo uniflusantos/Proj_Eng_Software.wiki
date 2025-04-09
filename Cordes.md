@@ -95,7 +95,7 @@ Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstormi
 
 > **Obs:** "Sistema" refere-se às APIs e integrações (backend) do site, e "web app" refere-se ao front-end do app e suas funcionalidades.
 
-1. O sistema deve permitir que o usuário cadastrar-se com e subsequentemente realizar login em sua conta cadastrada.
+1. O sistema deve permitir que o usuário cadastre-se com email, login e senha, e subsequentemente realize login em sua conta cadastrada.
 
 2. O sistema deve permitir que o usuário realize a assinatura da licença, aceitando cartão de crédito como forma de pagamento.
 
