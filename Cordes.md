@@ -85,8 +85,6 @@ serviço no dia a dia (ex: operadores de caixa, gerentes, vendedores).
 mudanca nas operações do comércio podem melhorar tanto os preços como a qualidade do
 serviço.
 
--Analistas de dados: Utilizarão os dados coletados para obter insights para os comércios
-
 # Coleta de requisitos
 
 Como técnica para coleta de requisitos, elegemos a prototipagem e o brainstorming. O desenvolvimento para a web requer produtos que sejam entregues o mais rápido possível, e que estejam em constante atualização, e o uso da prototipagem facilita a entrega um produto de forma rápida, além de permitir moldar o produto de acordo com o feedback dos usuários conforme o uso do software. Além disso, o brainstorming nos permite não depender inteiramente do feedback dos usuários para implementar novas funcionalidades e melhorar o funcionamento geral do produto.
