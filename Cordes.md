@@ -73,8 +73,6 @@ Foi escolhido o Kanban devido à sinergia com o framework escolhido (Next.js), p
 
 # Stakeholders
 
-Do lado do cliente:
-
 -Donos de comércios: São os clientes de fato do Cordes, os compradores dos
 serviços/licenças, e maiores beneficiados do serviço disponibilizado.
 
