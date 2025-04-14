@@ -31,9 +31,9 @@ Curiosidade: O nome Cordes é inspirado na antiga comuna francesa Cordes-sur-cie
 
 # Como se cadastrar
 
-O primeiro passo para adquirir o Cordes é criar uma conta no sistema da Cordes. Basta o cliente acessar a página inicial do site da Cordes e clicar no botão "Cadastro". Será solicitado ao cliente seu nome, email e a criação de uma senha. Após a entrada dessas informações por parte do cliente, o sistema realiza uma validação e, caso as informações sejam válidas, enviará um email de confirmação ao cliente. Após a confirmação do email, sua conta estará registrada no sistema. Se as informações fornecidas no cadastro não forem válidas, o sistema irá solicitar que o usuário insira os dados novamente.
+O primeiro passo para adquirir o Cordes é criar uma conta no sistema da Cordes. Basta o cliente acessar a página inicial do site da Cordes e clicar no botão "Cadastro". Será solicitado ao cliente seu nome, email e a criação de uma senha. Após a entrada dessas informações por parte do cliente, o sistema realiza uma validação e, caso as informações sejam válidas, a conta será registrada no sistema. Se as informações fornecidas no cadastro não forem válidas, o sistema irá solicitar que o usuário insira os dados novamente.
 
-![Cadastro_Diagrama](https://github.com/user-attachments/assets/edacbd82-8884-4583-91bb-6c20f1aec2d5)
+![Cadastro_Diagrama](https://github.com/user-attachments/assets/e683bd84-aca8-41d2-b963-70c3f33116db)
 
 # Sistema de vendas do Cordes
 
