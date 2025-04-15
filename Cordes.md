@@ -63,7 +63,7 @@ O Cordes tem seu faturamento inteiro baseado na assinatura das licenças. Após 
 
 Para realizar o cancelamento da assinatura, o cliente deve clicar em "Cancelamento" e preencher o formulário apresentado. O sistema irá validar se a conta em questão possui uma assinatura ativa, caso haja uma assinatura válida será enviado um email de confirmação para o endereço de email inserido no formulário. Em caso de confirmação, a licença será imediatamente cancelada.
 
-![Cancelamento_Diagrama](https://github.com/user-attachments/assets/ac68d02e-b6b0-4911-ace1-e0bd4ddbc90f)
+![Cancelamento_Diagrama](https://github.com/user-attachments/assets/8d434987-e92c-47ff-83c7-6835bb186d7d)
 
 # Parte 2
 
