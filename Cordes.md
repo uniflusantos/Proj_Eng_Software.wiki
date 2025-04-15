@@ -43,13 +43,13 @@ Para realizar a assinatura do web app, o usuário deve clicar em "Assinar agora"
 
 # Sistema de suporte do Cordes
 
-Caso o cliente encontre qualquer problema durante o uso do software, ou deseje solucionar uma dúvida, o usuário deve clicar no botão "Suporte", e preencher o formulário de contato. Após o contato, equipe Cordes realiza uma avaliação do formulário e entra em contato com o cliente para a resolução do problema. O contato será mantido até que o problema/dúvida seja resolvido. Após o encerramento do serviço de suporte, será enviado ao cliente um email com outro formulário para a avaliação do serviço de suporte.
+Caso o cliente encontre qualquer problema durante o uso do software, ou deseje solucionar uma dúvida, o usuário deve clicar no botão "Suporte", e preencher o formulário de contato. Após o contato, equipe Cordes realiza uma avaliação do formulário e entra em contato com o cliente para a resolução do problema. O contato será mantido até que o problema/dúvida seja resolvido.
 
 ![Suporte_Diagrama](https://github.com/user-attachments/assets/f030326d-cad3-4295-9b6f-866dd7cdf014)
 
 # Avaliação do software
 
-Após 30 dias de uso, o cliente receberá um email com um link para o formulário de avaliação do cordes, permitindo ao cliente fornecer feedback à equipe do Cordes sobre as funcionalidades do software e incluir comentários personalizados.
+O cliente pode a qualquer momento acessar a opção de "Feedback" disponível no site. Ao acessar, será encaminhado para um formulário feito no Google Forms, que pode ser preenchido com a avaliação que o cliente desejar. A avaliação é armazenada no sistema do Cordes e fica disponível na internet para outros usuários por meio do serviço "Google Avaliações".
 
 ![Avaliação_Diagrama](https://github.com/user-attachments/assets/034f1d8e-75aa-49ff-b382-9d308514f2e0)
 
