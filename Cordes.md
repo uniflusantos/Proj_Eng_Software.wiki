@@ -346,7 +346,30 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 ![diagrama_contexto](https://github.com/user-attachments/assets/86c64ded-2343-49de-8507-3126add8c087)
 
+## Classes de domínio
 
+## Usuário
+Pessoa que está acessando o site ou o webapp
+
+## Licença
+Estado de permissão que verifica se o usuário tem acesso ativo ao webapp, que pode ser adquirida.
+
+## Avaliação
+Formulário de avaliação preenchido pelo usuário do webapp.
+
+## Suporte
+
+## Item
+Item do estoque do comércio do usuário, que pode ser gerenciado.
+
+## Venda
+Venda realizada pelo comércio do cliente, que contém as informações do usuário e do item envolvidos na venda.
+
+## Cliente
+Clientes do comércio do usuário, que podem ser gerenciados.
+
+## Relatório
+Relatório gerado pelo webapp a partir dos dados cadastrados de item, venda e cliente.
 
 
 
