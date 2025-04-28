@@ -346,6 +346,97 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 ![diagrama_contexto](https://github.com/user-attachments/assets/86c64ded-2343-49de-8507-3126add8c087)
 
+# Casos de Uso
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação    | UC01 - COMPRAR LICENÇA |
+| Função           | Este caso de uso descreve as etapas percorridas por um cliente para comprar uma licença do webapp |
+| Atores           | Usuário sem licença |
+| Pré-condição     | O usuário precisa estar logado no sistema |
+| Pós-condição     | Licença adquirida e webapp liberado para uso pelo usuário |
+| Fluxo Principal - Comprar a Licença | 1 - O usuário seleciona a opção "Assinar Agora" <br><br> 2 - O sisema apresena a tela para que o cliente insira suas informações de pagamento <br><br> 3 - O usuário enra com suas informações de pagamento <br><br> 4 - O sistema valida o pagamento e disponibiliza a licença ao usuário |
+| Fluxo de exceção - Informações Inválidas | 1 - O usuário seleciona a opção comprar licença no site do Cordes <br><br> 2 - O sistema apresenta a tela para que o cliente insira suas informações de pagamento <br><br> 3 - O usuário enra com suas informações de pagamento <br><br> 4 - As informações de pagamento são inválidas, a operação é cancelada e a disponibilização da licença não ocorre |
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC02 - Cancelar Licença |
+| Função           | Este caso de uso descreve as etapas percorridas por um cliente para cancelar sua licença do webapp |
+| Atores           | Usuário com licença |
+| Pré-condição     | Usuário deve estar logado e possuir uma licença válida do webapp |
+| Pós-condição     | A licença do usuário é cancelada, a disponibilização do webapp é cessada ao fim do período atual de faturamento, e as cobranças de renovação de licença se encerram|
+| Fluxo Principal - Cancelar Licença | 1. O usuário seleciona a opção "Cancelamento" no site do Cordes <br><br> 2 - O sistema apresenta ao usuário com a tela de cancelamento, pedindo que entre com as informações necessárias <br><br> 3 - O usuário entra com as informações requisitadas <br><br> 4 - O sistema envia ao usuário um email com a confirmação do cancelamento <br><br> 5 - O usuário confirma o cancelamento por meio do email <br><br>|
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC03 - Realizar avaliação |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para realizar a avaliação do webapp |
+| Atores           | Usuário com licença |
+| Pré-condição     | Usuário deve estar logado no sistema e possuir uma licença válida do webapp |
+| Pós-condição     | A avaliação do usuário é recebida pela empresa e publicada na internet por meio do serviço Google Meu Negócio |
+| Fluxo Principal - Realizar Avaliação | 1 - O usuário seleciona a opção "Feedback" no site do Cordes <br><br> 2 - O sistema redireciona o usuário para um formulário no Google Forms com os campos disponibilizados para avaliação do usário <br><br> 3 - O usuário preenche o formulário com sua avaliação dos serviços do Cordes |
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC04 - Contatar o suporte |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para contatar a equipe de suporte do Cordes |
+| Atores           | Cliente sem licença ou Cliente com licença |
+| Pré-condição     | Usuário deve estar logado no sistema |
+| Pós-condição     | A mensagem do usuário é recebida pela equipe do Cordes que tratará de resolver o problema o quanto antes |
+| Fluxo Principal - Contatar o Suporte | 1 - O usuário seleciona a opção "Suporte" no site do Cordes <br><br> 2 - O sistema redireciona o usuário para um formulário no Google Forms com os campos em que o usuário pode especificar no que precisa de suporte <br><br> 3 - O usuário preenche o formulário de suporte com as informações do que necessita de ajuda |
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC05 - Gerenciar Inventário |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para realizar o gerenciamento de inventário no webapp |
+| Atores           | Usuário com licença |
+| Pré-condição     | Usuário deve estar logado no sistema e possuir uma licença válida do webapp |
+| Pós-condição     | O inventário do usuário é atualizado a partir das mudanças que fez |
+| Fluxo Principal - Adicionar itens ao inventário | 1 - O usuário seleciona a opção "Inventário" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de inventário, com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário preenche os campos com as informações do item que deseja adicionar <br><br> O sistema adiciona o item ao inventário |
+| Fluxo Alternativo - Atualizar itens do inventário | 1 - O usuário seleciona a opção "Gerenciar Inventário" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de inventário, com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona o item que quer atualizar e como quer atualizá-lo (aumentar ou diminuir a quantidade, atualizar o preço, etc...) <br><br> O sistema atualiza o item no inventário |
+| Fluxo Alternativo - Remover itens do inventário | 1 - O usuário seleciona a opção "Gerenciar Inventário" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de inventário com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona o produto que deseja remover e clica em "Remover" <br><br> 4 - O sistema remove o item do inventário |
+| Fluxo de exceção - Informações Faltando ao Adicionar Produto | 1 - O usuário seleciona a opção "Gerenciar Inventário" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de inventário com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário não preenche todos os campos de informação disponibilizados <br><br> 4 - O sistema não registra a adição do item e pede ao usuário que complete todos os campos |
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC06 - Gerenciar Vendas |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para realizar o gerenciamento de vendas no webapp do Cordes |
+| Atores           | Usuário com licença |
+| Pré-condição     | Usuário deve estar logado no sistema e possuir uma licença válida do webapp |
+| Pós-condição     | Seção de vendas é atualizada com as mudanças feitas pelo usuário |
+| Fluxo Principal - Adicionar uma Venda | 1 - O usuário seleciona a opção "Vendas" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de vendas com as opções de CRUD disponibilizadas <br><br> 3 - O usuário preenche os campos com as informações da venda que deseja registrar <br><br> 4 - O sistema registra a venda e atualiza a receita total |
+| Fluxo Alternativo - Deletar uma Venda | 1 - O usuário seleciona a opção "Vendas" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de vendas com as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona a venda que deseja remover e clica no ícone de deletar <br><br> 4 - O sistema deleta a venda e deduz seu valor da receita total |
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC07 - Gerenciar Clientes |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para realizar o gerenciamento de clientes no webapp |
+| Atores           | Usuário com licença |
+| Pré-condição     | Usuário deve estar logado no sistema e possuir uma licença válida do webapp |
+| Pós-condição     | Seção de clientes é atualizada a partir das mudanças feitas pelo usuário |
+| Fluxo Principal - Adicionar Cliente | 1 - O usuário seleciona a opção "Clientes" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de clientes, com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário preenche os campos com as informações do cliente que deseja adicionar <br><br> O sistema registra a adição do cliente |
+| Fluxo Alternativo - Atualizar Cliente | 1 - O usuário seleciona a opção "Clientes" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de clientes, com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona o cliente que quer atualizar e como quer atualizá-lo (trocar o nome, o email, etc...) <br><br> O sistema atualiza as informações do cliente |
+| Fluxo Alternativo - Remover Clientes | 1 - O usuário seleciona a opção "Clientes" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de clientes com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona o cliente que deseja remover e clica em "Remover" <br><br> 4 - O sistema remove o cliente dos registros |
+| Fluxo de exceção - Informações Faltando ao Adicionar Cliente | 1 - O usuário seleciona a opção "Clientes" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de clientes com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário não preenche todos os campos de informação disponibilizados <br><br> 4 - O sistema não registra a adição do cliente e pede ao usuário que complete todos os campos |
+|                  |                 |
+
+|                  |                 |
+| ---------------- | --------------- |
+| Identificação     | UC08 - Visualizar ou Baixar Relatórios |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para visualizar ou baixar relatórios |
+| Atores           | Usuário com licença |
+| Pré-condição     | Usuário deve estar logado no sistema e possuir uma licença válida do webapp |
+| Pós-Condição     | Relatório visualizado ou baixado pelo usuário |
+| Fluxo Principal - Visualizar Relatório  | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona qual tipo de relatório deseja ver (Inventário, Vendas, Clientes) <br><br> 4 - O sistema apresenta os relatórios ao usuário|
+| Fluxo Alternativo - Baixar Relatórios | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona alguma das opções de baixar relatório (formato PDF ou Excel) <br><br> 4 - O relatório é baixado no sistema do usuário |
+|                  |                 |
+
 ## Classes de domínio
 
 ## Usuário
