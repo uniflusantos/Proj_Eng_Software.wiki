@@ -342,7 +342,7 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 # Parte 3
 
-## Diagrama de Contexto
+# Diagrama de Contexto
 
 ![diagrama_contexto](https://github.com/user-attachments/assets/86c64ded-2343-49de-8507-3126add8c087)
 
