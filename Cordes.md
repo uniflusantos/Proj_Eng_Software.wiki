@@ -346,7 +346,7 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 ![diagrama_contexto](https://github.com/user-attachments/assets/86c64ded-2343-49de-8507-3126add8c087)
 
-## Casos de Uso
+# Casos de Uso
 
 ## Caso 1
 
@@ -453,7 +453,7 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo Alternativo - Baixar Relatórios | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona alguma das opções de baixar relatório (formato PDF ou Excel) <br><br> 4 - O relatório é baixado no sistema do usuário |
 |                  |                 |
 
-## Classes de domínio
+# Classes de domínio
 
 ## Usuário
 Pessoa que está acessando o site ou o webapp
