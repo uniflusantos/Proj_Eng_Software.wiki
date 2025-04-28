@@ -346,7 +346,9 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 ![diagrama_contexto](https://github.com/user-attachments/assets/86c64ded-2343-49de-8507-3126add8c087)
 
-# Casos de Uso
+## Casos de Uso
+
+## Caso 1
 
 |                  |                 |
 | ---------------- | --------------- |
@@ -359,6 +361,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo de exceção - Informações Inválidas | 1 - O usuário seleciona a opção comprar licença no site do Cordes <br><br> 2 - O sistema apresenta a tela para que o cliente insira suas informações de pagamento <br><br> 3 - O usuário enra com suas informações de pagamento <br><br> 4 - As informações de pagamento são inválidas, a operação é cancelada e a disponibilização da licença não ocorre |
 |                  |                 |
 
+## Caso 2
+
 |                  |                 |
 | ---------------- | --------------- |
 | Identificação     | UC02 - Cancelar Licença |
@@ -368,6 +372,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Pós-condição     | A licença do usuário é cancelada, a disponibilização do webapp é cessada ao fim do período atual de faturamento, e as cobranças de renovação de licença se encerram|
 | Fluxo Principal - Cancelar Licença | 1. O usuário seleciona a opção "Cancelamento" no site do Cordes <br><br> 2 - O sistema apresenta ao usuário com a tela de cancelamento, pedindo que entre com as informações necessárias <br><br> 3 - O usuário entra com as informações requisitadas <br><br> 4 - O sistema envia ao usuário um email com a confirmação do cancelamento <br><br> 5 - O usuário confirma o cancelamento por meio do email <br><br>|
 |                  |                 |
+
+## Caso 3
 
 |                  |                 |
 | ---------------- | --------------- |
@@ -379,6 +385,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo Principal - Realizar Avaliação | 1 - O usuário seleciona a opção "Feedback" no site do Cordes <br><br> 2 - O sistema redireciona o usuário para um formulário no Google Forms com os campos disponibilizados para avaliação do usário <br><br> 3 - O usuário preenche o formulário com sua avaliação dos serviços do Cordes |
 |                  |                 |
 
+## Caso 4
+
 |                  |                 |
 | ---------------- | --------------- |
 | Identificação     | UC04 - Contatar o suporte |
@@ -388,6 +396,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Pós-condição     | A mensagem do usuário é recebida pela equipe do Cordes que tratará de resolver o problema o quanto antes |
 | Fluxo Principal - Contatar o Suporte | 1 - O usuário seleciona a opção "Suporte" no site do Cordes <br><br> 2 - O sistema redireciona o usuário para um formulário no Google Forms com os campos em que o usuário pode especificar no que precisa de suporte <br><br> 3 - O usuário preenche o formulário de suporte com as informações do que necessita de ajuda |
 |                  |                 |
+
+## Caso 5
 
 |                  |                 |
 | ---------------- | --------------- |
@@ -402,6 +412,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo de exceção - Informações Faltando ao Adicionar Produto | 1 - O usuário seleciona a opção "Gerenciar Inventário" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de inventário com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário não preenche todos os campos de informação disponibilizados <br><br> 4 - O sistema não registra a adição do item e pede ao usuário que complete todos os campos |
 |                  |                 |
 
+## Caso 6
+
 |                  |                 |
 | ---------------- | --------------- |
 | Identificação     | UC06 - Gerenciar Vendas |
@@ -412,6 +424,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo Principal - Adicionar uma Venda | 1 - O usuário seleciona a opção "Vendas" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de vendas com as opções de CRUD disponibilizadas <br><br> 3 - O usuário preenche os campos com as informações da venda que deseja registrar <br><br> 4 - O sistema registra a venda e atualiza a receita total |
 | Fluxo Alternativo - Deletar uma Venda | 1 - O usuário seleciona a opção "Vendas" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de vendas com as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona a venda que deseja remover e clica no ícone de deletar <br><br> 4 - O sistema deleta a venda e deduz seu valor da receita total |
 |                  |                 |
+
+## Caso 7
 
 |                  |                 |
 | ---------------- | --------------- |
@@ -425,6 +439,8 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo Alternativo - Remover Clientes | 1 - O usuário seleciona a opção "Clientes" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de clientes com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário seleciona o cliente que deseja remover e clica em "Remover" <br><br> 4 - O sistema remove o cliente dos registros |
 | Fluxo de exceção - Informações Faltando ao Adicionar Cliente | 1 - O usuário seleciona a opção "Clientes" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de gerenciamento de clientes com todas as opções de CRUD disponibilizadas <br><br> 3 - O usuário não preenche todos os campos de informação disponibilizados <br><br> 4 - O sistema não registra a adição do cliente e pede ao usuário que complete todos os campos |
 |                  |                 |
+
+## Caso 8
 
 |                  |                 |
 | ---------------- | --------------- |
