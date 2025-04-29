@@ -459,7 +459,7 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 # Modelo Conceitual
 
-![image](https://github.com/user-attachments/assets/7f1d6012-ee28-4c36-a89f-ec84f9a2a1b0)
+![image](https://github.com/user-attachments/assets/c2721c6e-5b50-46c9-bd6b-ae551e020e0f)
 
 # Classes de domínio
 
