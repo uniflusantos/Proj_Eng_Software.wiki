@@ -448,13 +448,13 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 |                  |                 |
 | ---------------- | --------------- |
-| Identificação     | UC08 - Visualizar ou Baixar Relatórios |
-| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para visualizar ou baixar relatórios |
+| Identificação     | UC08 - Visualizar ou Exportar Relatórios |
+| Função           | Este caso de uso descreve as etapas percorridas pelo usuário para visualizar ou exportar relatórios |
 | Atores           | Usuário com licença |
 | Pré-condição     | Usuário deve estar logado no sistema e possuir uma licença válida do webapp |
 | Pós-Condição     | Relatório visualizado ou baixado pelo usuário |
 | Fluxo Principal - Visualizar Relatório  | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona qual tipo de relatório deseja ver (Inventário, Vendas, Clientes) <br><br> 4 - O sistema apresenta os relatórios ao usuário|
-| Fluxo Alternativo - Baixar Relatórios | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona alguma das opções de baixar relatório (formato PDF ou Excel) <br><br> 4 - O relatório é baixado no sistema do usuário |
+| Fluxo Alternativo - Exportar Relatórios | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona alguma das opções de exportar relatório (formato PDF ou Excel) <br><br> 4 - O relatório é baixado no sistema do usuário |
 |                  |                 |
 
 # Classes de domínio
@@ -464,11 +464,6 @@ Pessoa que está acessando o site ou o webapp
 
 ## Licença
 Estado de permissão que verifica se o usuário tem acesso ativo ao webapp, que pode ser adquirida.
-
-## Avaliação
-Formulário de avaliação preenchido pelo usuário do webapp.
-
-## Suporte
 
 ## Item
 Item do estoque do comércio do usuário, que pode ser gerenciado.
