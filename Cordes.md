@@ -348,7 +348,7 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 
 # Diagrama de Casos de Uso
 
-![image](https://github.com/user-attachments/assets/b8c8da08-1856-45c5-95e1-aeec70beb434)
+![image](https://github.com/user-attachments/assets/3fea6a80-1a9d-4151-a815-985933daad1e)
 
 # Casos de Uso
 
