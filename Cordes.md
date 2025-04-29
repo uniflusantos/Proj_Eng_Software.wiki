@@ -457,6 +457,10 @@ Então a cobrança da renovação deve ser feita, o cliente receber o invoice e 
 | Fluxo Alternativo - Exportar Relatórios | 1 - O usuário seleciona a opção "Relatórios" no webapp do Cordes <br><br> 2 - O sistema apresenta ao usuário a tela de relatórios com dados gerados a partir das informações registradas pelo usuário no sistema <br><br> 3 - O usuário seleciona alguma das opções de exportar relatório (formato PDF ou Excel) <br><br> 4 - O relatório é baixado no sistema do usuário |
 |                  |                 |
 
+# Modelo Conceitual
+
+![image](https://github.com/user-attachments/assets/d55ea7d6-a751-42f1-8c6e-17689f5284ba)
+
 # Classes de domínio
 
 ## Usuário
