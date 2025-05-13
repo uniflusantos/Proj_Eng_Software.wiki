@@ -483,8 +483,17 @@ Clientes do comércio do usuário, que podem ser gerenciados.
 ## Relatório
 Relatório gerado pelo webapp a partir dos dados cadastrados de item, venda e cliente.
 
+# Parte 4
 
+# Objetivo
 
+Esta parte tem como objetivo detalhar a escolha dos padrões arquiteturais, o projeto de arquitetura e os requisitos não funcionais do projeto de arquitetura.
+
+# Escolha dos Padrões Arquiteturais
+
+O padrão escolhido foi a arquitetura cliente – servidor, devido à sua grande similaridade com a forma como nosso sistema funciona, facilitando a organização das informações, dos componentes, dos requisitos não funcionais e da estrutura fundamental do sistema.
+
+Como trabalhamos com um serviço de armazenamento de informações em nuvem, e com o gerenciamento (CRUD) dessas informações, a arquitetura cliente - servidor representa de maneira acurada todos os processos presentes em nosso sistema.
 
 
 
