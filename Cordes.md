@@ -495,5 +495,10 @@ O padrão escolhido foi a arquitetura cliente – servidor, devido à sua grande
 
 Como trabalhamos com um serviço de armazenamento de informações em nuvem, e com o gerenciamento (CRUD) dessas informações, a arquitetura cliente - servidor representa de maneira acurada todos os processos presentes em nosso sistema.
 
+# Projeto de Arquitetura
 
+![image](https://github.com/user-attachments/assets/a5bb07b1-25b9-4d1a-bacc-2f7cfed3440e)
 
+As interações HTTPS representam as interações do usuário com o site do Cordes, em que o webserver interage com o banco de dados acessando a tabela de informações de clientes para retornar as respostas. As interações SQL representam as interações do usuário diretamente com o webapp do Cordes, em que o webserver interage com o banco de dados acessando a tabela de dados do usuário, que representam os dados fornecidos pelo usuário ao sistema de nuvem do Cordes. As interações entre o webserver e o banco de dados ocorrem por meio de queries SQL.
+
+# Requisitos Não Funcionais
