@@ -502,3 +502,14 @@ Como trabalhamos com um serviço de armazenamento de informações em nuvem, e c
 As interações HTTPS representam as interações do usuário com o site do Cordes, em que o webserver interage com o banco de dados acessando a tabela de informações de clientes para retornar as respostas. As interações SQL representam as interações do usuário diretamente com o webapp do Cordes, em que o webserver interage com o banco de dados acessando a tabela de dados do usuário, que representam os dados fornecidos pelo usuário ao sistema de nuvem do Cordes. As interações entre o webserver e o banco de dados ocorrem por meio de queries SQL.
 
 # Requisitos Não Funcionais
+
+Performance - As requisições ao servidor e resposta ao usuário devem ocorrer em menos de 1000ms, tempo alcançado por meio de otimizações nos códigos e algoritmos utilizados pelo Cordes e otimização do banco de dados.
+
+Segurança - Todas as informações em ambas as tabelas do banco de dados são protegidas com criptografia de ponta a ponta.
+
+Disponibilidade - Os servidores e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para manutenção e tratamento de erros) do tempo.
+
+Usabilidade - As interfaces apresentadas ao cliente devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
+
+Interoperabilidade - Todas as interfaces do site e do webapp devem se adaptar a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...) e a diferentes sistemas operacionais (windows, mac, linux, android, ios, etc..).
+
