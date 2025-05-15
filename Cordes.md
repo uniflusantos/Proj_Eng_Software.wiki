@@ -491,25 +491,19 @@ Esta parte tem como objetivo detalhar a escolha dos padrões arquiteturais, o pr
 
 # Escolha dos Padrões Arquiteturais
 
-O padrão escolhido foi a arquitetura cliente – servidor, devido à sua grande similaridade com a forma como nosso sistema funciona, facilitando a organização das informações, dos componentes, dos requisitos não funcionais e da estrutura fundamental do sistema.
-
-Como trabalhamos com um serviço de armazenamento de informações em nuvem, e com o gerenciamento (CRUD) dessas informações, a arquitetura cliente - servidor representa de maneira acurada todos os processos presentes em nosso sistema.
+A arquitetura cliente-servidor permite "centralizar" o funcionamento do serviço, facilitando a manutenção e atualização do software, alem de uma maior acessibilidade, porque clientes de diferentes plataformas podem acessar o serviço da mesma forma.
 
 # Projeto de Arquitetura
 
 ![image](https://github.com/user-attachments/assets/a5bb07b1-25b9-4d1a-bacc-2f7cfed3440e)
 
-As interações HTTPS representam as interações do usuário com o site do Cordes, em que o webserver interage com o banco de dados acessando a tabela de informações de clientes para retornar as respostas. As interações SQL representam as interações do usuário diretamente com o webapp do Cordes, em que o webserver interage com o banco de dados acessando a tabela de dados do usuário, que representam os dados fornecidos pelo usuário ao sistema de nuvem do Cordes. As interações entre o webserver e o banco de dados ocorrem por meio de queries SQL.
+As interações HTTPS representam as interações do usuário com o webapp do Cordes, que servem para solicitar que o servidor interaja com o banco de dados acessando as tabelas de informações de clientes, vendas, ou inventario do usuario para retornar as respostas.  As interações entre o servidor e o banco de dados ocorrem por meio de queries SQL enviadas atraves de APIs para o banco de dados a partir das acoes do usuario.
 
 # Requisitos Não Funcionais
 
-Performance - As requisições ao servidor e resposta ao usuário devem ocorrer em menos de 1000ms, tempo alcançado por meio de otimizações nos códigos e algoritmos utilizados pelo Cordes e otimização do banco de dados.
+Os servidores e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para manutenção e tratamento de erros) do tempo.
 
-Segurança - Todas as informações em ambas as tabelas do banco de dados são protegidas com criptografia de ponta a ponta.
+As interfaces apresentadas ao cliente devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques. Alem disso o Cordes deve ter design responsivo, para permitir o uso em qualquer dispositivo.
 
-Disponibilidade - Os servidores e o acesso aos dados em nuvem devem estar disponíveis 99.9% (0.01% para manutenção e tratamento de erros) do tempo.
-
-Usabilidade - As interfaces apresentadas ao cliente devem ser intuitivas para facilitar o uso por parte do usuário, incluindo menus de navegação concisos, fontes facilmente legíveis, botões claramente visíveis e funcionais, para que o usuário possa encontrar o que deseja com o mínimo de cliques.
-
-Interoperabilidade - Todas as interfaces do site e do webapp devem se adaptar a diferentes tipos de dispositivos (computadores, celulares, tablets, etc...) e a diferentes sistemas operacionais (windows, mac, linux, android, ios, etc..).
+Usuarios devem poder acessar acessar o Cordes em qualquer sistema operacional.
 
